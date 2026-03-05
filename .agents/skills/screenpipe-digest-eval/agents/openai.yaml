@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenpipe Digest Eval"
+  short_description: "Score deep digest quality with fixed 5-dimension rubric"
+  default_prompt: "Use $screenpipe-digest-eval to score a deep daily report and return PASS or FAIL."

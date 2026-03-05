@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenpipe Digest Deep"
+  short_description: "Generate high-fidelity 24h Screenpipe digest reports"
+  default_prompt: "Use $screenpipe-digest-deep to produce a deep 24h report using references/daily-report-template.md."
