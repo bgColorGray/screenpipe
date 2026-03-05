@@ -1,0 +1,1364 @@
+{
+  "auto": {
+    "components_cli_command_dialog": {
+      "k001": "cmd",
+      "k002": "powershell"
+    },
+    "components_conversation_bubble": {
+      "k001": "mic",
+      "k002": "output",
+      "k003": "(no transcription)"
+    },
+    "components_deeplink_handler": {
+      "k001": "logged in!",
+      "k002": "you have been logged in",
+      "k003": "failed to load user",
+      "k004": "navigating to timestamp",
+      "k005": "invalid timestamp",
+      "k006": "could not parse the timeline link",
+      "k007": "recording started",
+      "k008": "screen recording has been initiated",
+      "k009": "recording stopped",
+      "k010": "screen recording has been stopped"
+    },
+    "components_dev_mode_settings": {
+      "k001": "error",
+      "k002": "failed to save dev mode setting",
+      "k003": "starting screenpipe",
+      "k004": "please wait...",
+      "k005": "screenpipe started",
+      "k006": "screenpipe is now running.",
+      "k007": "failed to start screenpipe.",
+      "k008": "stopping screenpipe",
+      "k009": "screenpipe stopped",
+      "k010": "screenpipe is now stopped.",
+      "k011": "failed to stop screenpipe.",
+      "k012": "enable dev mode",
+      "k013": "on = use CLI for more control",
+      "k014": "in dev mode, backend won't",
+      "k015": "auto start when starting the app",
+      "k016": "stop",
+      "k017": "stop screenpipe backend",
+      "k018": "start",
+      "k019": "start screenpipe recording",
+      "k020": "manually start or stop screenpipe recording",
+      "k021": "(auto started when dev mode is off)"
+    },
+    "components_log_file_button": {
+      "k001": "error",
+      "k002": "failed to open log file",
+      "k003": "Search value",
+      "k004": "open in default app",
+      "k005": "failed to read log file",
+      "k006": "view",
+      "k007": "log files",
+      "k008": "select a log file from the list",
+      "k009": "send logs",
+      "k010": "no log files found yet, come back later"
+    },
+    "components_log_viewer_v2": {
+      "k001": "clear logs"
+    },
+    "components_model_download_tracker": {
+      "k001": "downloading model",
+      "k002": "installing ffmpeg",
+      "k003": "ffmpeg installed",
+      "k004": "ffmpeg is ready to use",
+      "k005": "model downloaded",
+      "k006": "model is ready to use"
+    },
+    "components_notification_handler": {
+      "k001": "welcome to screenpipe"
+    },
+    "components_onboarding_api_setup": {
+      "k001": "No AI preset found",
+      "k002": "Please create at least one AI preset",
+      "k003": "Validating AI provider",
+      "k004": "Please wait...",
+      "k005": "You are a helpful assistant that tells short jokes.",
+      "k006": "Error validating AI provider",
+      "k007": "AI provider validated successfully",
+      "k008": "You're all set!",
+      "k009": "screenpipe-logo",
+      "k010": "setup your ai settings",
+      "k011": "don't have api key ? set up ollama locally"
+    },
+    "components_onboarding_dev_configuration": {
+      "k001": "to start using the screenpipe cli,",
+      "k002": "to use the screenpipe cli, open your cmd with admin privileges and navigate to '%LOCALAPPDATA%\\screenpipe' or run this command to view all setup arguments",
+      "k003": "starting screenpipe with custom arguments,",
+      "k004": "after reviewing the cli arguments, choose your setup options and start screenpipe with your preference. replace arguments as needed. for example:",
+      "k005": "to use the screenpipe cli, open your terminal and navigate to '/Applications/screenpipe.app/Contents/MacOS/' or run this command to view all setup arguments",
+      "k006": "starting screenpipe with custom arguments",
+      "k007": "open your terminal and navigate to the installation directory (usually /usr/local/bin) or run this command, this will show all arguments to setup screenpipe as you prefer.",
+      "k008": "screenpipe-logo",
+      "k009": "screenpipe in dev mode",
+      "k010": "by using the cli,",
+      "k011": "you can manually configure and manage backend processes for advanced\n            customization and debugging.",
+      "k012": "run the screenpipe backend via cli:",
+      "k013": "learn more about screenpipe args & api",
+      "k014": "note: if you use dev mode, you will have to start and maintain the\n        recording process yourself in the terminal"
+    },
+    "components_onboarding_dev_or_non_dev": {
+      "k001": "standard mode",
+      "k002": "screenpipe takes care of everything for you, making it easy and stress-free.",
+      "k003": "dev mode",
+      "k004": "run the CLI on top of the UI, and customize screenpipe to fit your needs.",
+      "k005": "success",
+      "k006": "dev mode enabled successfully",
+      "k007": "screenpipe backend is in standard mode",
+      "k008": "error",
+      "k009": "screenpipe-logo",
+      "k010": "how do you prefer to use screenpipe?"
+    },
+    "components_onboarding_explain_instructions": {
+      "k001": "Background Recording",
+      "k002": "screenpipe runs quietly in the background, capturing your screen and audio activities without interruption.",
+      "k003": "Timeline View",
+      "k004": "Access your timeline to see a visual representation of your day's activities, organized chronologically.",
+      "k005": "AI Search",
+      "k006": "Use natural language to search through your recorded data. Ask questions like 'What did I work on yesterday?'",
+      "k007": "Customize Settings",
+      "k008": "Adjust recording preferences, privacy settings, and AI configurations to match your workflow.",
+      "k009": "Show/Hide screenpipe",
+      "k010": "Start Recording",
+      "k011": "Stop Recording",
+      "k012": "You're All Set! 🎉",
+      "k013": "screenpipe is now configured and ready to help you remember everything. Here's how to get the most out of it.",
+      "k014": "Quick Tips",
+      "k015": "Start using your computer normally. screenpipe will build your timeline in the background.",
+      "k016": "Pro tip:",
+      "k017": "Come back in a few minutes to see your first recorded activities!",
+      "k018": "Back",
+      "k019": "Start Using screenpipe"
+    },
+    "components_onboarding_introduction": {
+      "k001": "records your screen",
+      "k002": "captures everything you see and do on your computer",
+      "k003": "captures audio",
+      "k004": "records conversations, meetings, and all audio interactions",
+      "k005": "creates a timeline",
+      "k006": "organizes everything into an easy-to-navigate visual timeline",
+      "k007": "ai-powered search",
+      "k008": "ask questions about your recorded data using AI",
+      "k009": "screenpipe-logo",
+      "k010": "screenpipe",
+      "k011": "memory infrastructure for your computer",
+      "k012": "100% local • open source",
+      "k013": "how it works",
+      "k014": "record",
+      "k015": "timeline",
+      "k016": "search",
+      "k017": "get started"
+    },
+    "components_onboarding_personalize": {
+      "k001": "Maximum AI assistance",
+      "k002": "Full AI analysis with cloud processing for best results",
+      "k003": "Balanced AI assistance",
+      "k004": "Good AI analysis with some local processing",
+      "k005": "Minimal AI assistance",
+      "k006": "Basic analysis with local processing only",
+      "k007": "Recommended",
+      "k008": "screenpipe-logo",
+      "k009": "Choose your AI assistance level",
+      "k010": "screenpipe uses AI to help you find and understand your recorded data. Choose how much AI assistance you'd like.",
+      "k011": "You can always change this setting later in preferences."
+    },
+    "components_onboarding_pipes": {
+      "k001": "screenpipe-logo",
+      "k002": "screenpipe tips",
+      "k003": "screenpipe is built to be fully extensible,",
+      "k004": "allowing you to enhance its capabilities with custom pipes,\n            versatile plugins that streamline workflow automation for analyzing,\n            managing your captured data.",
+      "k005": "we offer bounties for pipes or make it easy for you to monetize it\n            through Stripe & our pipe store!",
+      "k006": "checkout our docs for creating your own pipe!"
+    },
+    "components_onboarding_shortcut_gate": {
+      "k001": "recording ·",
+      "k002": "press to see your timeline",
+      "k003": "skip →",
+      "k004": "s"
+    },
+    "components_onboarding_single_codeblock": {
+      "k001": "Copy",
+      "k002": "Copy code"
+    },
+    "components_onboarding_status": {
+      "k001": "[Error reading file]",
+      "k002": "screenpipe"
+    },
+    "components_onboarding_timeline_ai_demo": {
+      "k001": "then chat with your history",
+      "k002": "timeline",
+      "k003": "2:00pm",
+      "k004": "press",
+      "k005": "what was discussed here?",
+      "k006": "In this meeting you discussed",
+      "k007": "Q1 roadmap priorities..."
+    },
+    "components_onboarding_usecases_selection": {
+      "k001": "find something i saw",
+      "k002": "i saw something on my screen but can't remember where or when",
+      "k003": "remember conversations",
+      "k004": "i want to recall what was said in meetings or calls",
+      "k005": "track my time",
+      "k006": "i want to see how i actually spend time on my computer",
+      "k007": "build with my data",
+      "k008": "i'm a developer and want to build automations on my screen data",
+      "k009": "local ai alternative",
+      "k010": "i want a private, local alternative to cloud ai tools",
+      "k011": "just exploring",
+      "k012": "i heard about screenpipe and want to see what it does",
+      "k013": "something else",
+      "k014": "tell us in your own words",
+      "k015": "screenpipe-logo",
+      "k016": "what's your #1 goal with screenpipe?",
+      "k017": "pick the one that matters most to you",
+      "k018": "what are you trying to do?",
+      "k019": "this helps us build the right features for you"
+    },
+    "components_onboarding_welcome": {
+      "k001": "transcribing...",
+      "k002": "screenpipe",
+      "k003": "REC"
+    },
+    "components_rewind_ai_presets_selector": {
+      "k001": "name",
+      "k002": "enter preset name",
+      "k003": "openai",
+      "k004": "ollama",
+      "k005": "custom",
+      "k006": "pi",
+      "k007": "api key",
+      "k008": "model",
+      "k009": "base url",
+      "k010": "your-api-key",
+      "k011": "select model",
+      "k012": "Haiku 4.5 (fast)",
+      "k013": "Opus 4.5 (powerful)",
+      "k014": "max context",
+      "k015": "maximum number of characters to send to the ai model.",
+      "k016": "k",
+      "k017": "prompt",
+      "k018": "enter your custom prompt here",
+      "k019": "Name is required",
+      "k020": "Settings not initialized",
+      "k021": "Please choose a different name",
+      "k022": "New preset has been created from copy",
+      "k023": "Your changes have been saved",
+      "k024": "New preset has been added",
+      "k025": "Please set another preset as default first",
+      "k026": "Login required to use Screenpipe Cloud",
+      "k027": "Login",
+      "k028": "Login required to use this preset",
+      "k029": "Press",
+      "k030": "to cycle presets",
+      "k031": "search presets...",
+      "k032": "no presets found.",
+      "k033": "recommended",
+      "k034": "default",
+      "k035": "create new preset"
+    },
+    "components_rewind_chat_message": {
+      "k001": "navigating to timestamp",
+      "k002": "navigation failed",
+      "k003": "could not navigate to the timeline"
+    },
+    "components_rewind_chat_message_actions": {
+      "k001": "Copy message"
+    },
+    "components_rewind_current_frame_timeline": {
+      "k001": "No Frame Selected",
+      "k002": "Select a point on the timeline to view a recorded frame.",
+      "k003": "Previous",
+      "k004": "Next",
+      "k005": "Current frame"
+    },
+    "components_rewind_date_range_picker": {
+      "k001": "Filter by Date"
+    },
+    "components_rewind_example_search_cards": {
+      "k001": "summarize last hour meeting",
+      "k002": "summarize my mails",
+      "k003": "time spent last hour",
+      "k004": "window:",
+      "k005": "app:",
+      "k006": "limit:",
+      "k007": "min:",
+      "k008": "start:",
+      "k009": "screenpipe is not running. examples are disabled."
+    },
+    "components_rewind_export_button": {
+      "k001": "No frames selected",
+      "k002": "Please select frames to export",
+      "k003": "Connection timeout",
+      "k004": "Failed to connect to the server. Please try again.",
+      "k005": "Video exported",
+      "k006": "Your video has been exported successfully",
+      "k007": "Download failed",
+      "k008": "Failed to download the video. Please try again.",
+      "k009": "Export failed",
+      "k010": "Failed to process server response",
+      "k011": "Connection closed",
+      "k012": "The server connection was closed unexpectedly",
+      "k013": "Connection error. Please try again.",
+      "k014": "Failed to export video. Please try again.",
+      "k015": "EXPORT VIDEO"
+    },
+    "components_rewind_image_card": {
+      "k001": "Failed to load frame"
+    },
+    "components_rewind_mermaid_diagram": {
+      "k001": "diagram error:"
+    },
+    "components_rewind_timeline": {
+      "k001": "Building Your Memory",
+      "k002": "Screenpipe is recording your screen activity. Your timeline will appear here as frames are captured.",
+      "k003": "Recording in progress",
+      "k004": "Check back in a few minutes",
+      "k005": "Refresh timeline",
+      "k006": "Close (Esc)",
+      "k007": "Loading Timeline",
+      "k008": "Fetching your recorded frames...",
+      "k009": "Press Esc or click X to close",
+      "k010": "Finding frame...",
+      "k011": "Connection Error",
+      "k012": "Unable to reach your screenpipe data. Please verify that the\n\t\t\t\t\t\t\t\tscreenpipe turned on.",
+      "k013": "Reload Timeline",
+      "k014": "Loading timeline...",
+      "k015": "Failed to load timeline data",
+      "k016": "Recording... timeline will appear soon"
+    },
+    "components_rewind_timeline_agents": {
+      "k001": "summarize this chunk of activity in 2-3 sentences, focus on key events and patterns",
+      "k002": "good at processing long time ranges but quality decreases with shorter time ranges",
+      "k003": "create a hierarchical summary with these sections:\n                ### overview\n                (one paragraph summary of entire time range, focusing on answering the user's question)\n\n                ### timeline\n                (list of chunk summaries with timestamps)\n\n                ### patterns\n                (key patterns or insights across chunks)",
+      "k004": "analyzes everything: apps, windows, text & audio",
+      "k005": "analyze all context including apps, windows, text & audio. provide insights about user activity patterns",
+      "k006": "focuses on app & window usage data",
+      "k007": "analyze app and window usage patterns, focus on work habits and application transitions",
+      "k008": "analyzes visible text (OCR)",
+      "k009": "analyze OCR text content, identify key topics and information being viewed",
+      "k010": "focuses on audio transcriptions",
+      "k011": "analyze audio transcriptions, identify key conversations and spoken content"
+    },
+    "components_rewind_timeline_ai_panel": {
+      "k001": "OpenAI",
+      "k002": "Ollama",
+      "k003": "Custom",
+      "k004": "Screenpipe Cloud",
+      "k005": "Pi",
+      "k006": "error",
+      "k007": "failed to generate AI response. please try again.",
+      "k008": "ASK AI",
+      "k009": "using",
+      "k010": "ask about this time range..."
+    },
+    "components_rewind_timeline_app_context_popover": {
+      "k001": "min ·",
+      "k002": "window",
+      "k003": "top sites",
+      "k004": "transcript",
+      "k005": "more",
+      "k006": "search"
+    },
+    "components_rewind_timeline_audio_transcript": {
+      "k001": "audio transcripts",
+      "k002": "Group by device",
+      "k003": "Conversation thread",
+      "k004": "No audio in this time window"
+    },
+    "components_rewind_timeline_timeline": {
+      "k001": "Zoom in (or pinch/Cmd+scroll)",
+      "k002": "Zoom out (or pinch/Cmd+scroll)",
+      "k003": "new",
+      "k004": "audio recorded"
+    },
+    "components_rewind_timeline_timeline_controls": {
+      "k001": "Jump to now",
+      "k002": "search"
+    },
+    "components_rewind_timeline_timeline_dock_section": {
+      "k001": "ask ai about this"
+    },
+    "components_rewind_timeline_timeline_search": {
+      "k001": "Search your timeline",
+      "k002": "search in your timeline...",
+      "k003": "suggested searches"
+    },
+    "components_rewind_timeline_timeline_search_v2": {
+      "k001": "search your timeline",
+      "k002": "search in your timeline...",
+      "k003": "common keywords"
+    },
+    "components_rewind_video": {
+      "k001": "Loading media...",
+      "k002": "Your browser does not support the audio element.",
+      "k003": "Your browser does not support the video tag."
+    },
+    "components_screenpipe_status": {
+      "k001": "error",
+      "k002": "failed to open data directory.",
+      "k003": "restarting server",
+      "k004": "stopping screenpipe server...",
+      "k005": "starting screenpipe server...",
+      "k006": "server restarted",
+      "k007": "screenpipe server has been restarted successfully.",
+      "k008": "restart failed",
+      "k009": "failed to restart screenpipe server. please check the logs.",
+      "k010": "failed to open status dialog. please try again.",
+      "k011": "status",
+      "k012": "screenpipe status",
+      "k013": "view saved data",
+      "k014": "screenpipe server is not running",
+      "k015": "the server appears to be down or not responding",
+      "k016": "server control",
+      "k017": "check permissions",
+      "k018": "ensure screenpipe has the necessary permissions to function properly",
+      "k019": "screen recording",
+      "k020": "audio recording",
+      "k021": "status-message-text",
+      "k022": "status:",
+      "k023": ", last\n                        update:",
+      "k024": ", last update:",
+      "k025": "audio devices"
+    },
+    "components_settings_account_section": {
+      "k001": "stripe connected!",
+      "k002": "your account is now set up for payments",
+      "k003": "stripe setup incomplete",
+      "k004": "please complete the stripe onboarding process",
+      "k005": "failed to start checkout",
+      "k006": "Account",
+      "k007": "manage",
+      "k008": "logged out",
+      "k009": "logout",
+      "k010": "login",
+      "k011": "screenpipe pro",
+      "k012": "active",
+      "k013": "manage subscription",
+      "k014": "encrypted cloud sync — 50GB, 3 devices",
+      "k015": "cloud transcription — higher quality",
+      "k016": "priority support",
+      "k017": "save 34%",
+      "k018": "$228/year, billed annually",
+      "k019": "cloud transcription — higher quality, saves 2-3GB RAM",
+      "k020": "free tier:",
+      "k021": "local whisper transcription (uses ~2GB RAM)"
+    },
+    "components_settings_ai_presets": {
+      "k001": "Validation errors",
+      "k002": "Please fix all validation errors before saving",
+      "k003": "Please enter a name",
+      "k004": "Name is required",
+      "k005": "Preset created",
+      "k006": "Default preset has been created successfully",
+      "k007": "Preset updated",
+      "k008": "Changes have been saved successfully",
+      "k009": "Error saving preset",
+      "k010": "Something went wrong while saving the preset",
+      "k011": "Error fetching models",
+      "k012": "Please check your API key",
+      "k013": "back",
+      "k014": "AI provider",
+      "k015": "OpenAI",
+      "k016": "Ollama",
+      "k017": "Custom",
+      "k018": "Pi Agent",
+      "k019": "Preset Name",
+      "k020": "Enter preset name",
+      "k021": "Custom URL",
+      "k022": "Enter custom AI URL",
+      "k023": "API Key",
+      "k024": "Enter your AI API key",
+      "k025": "AI Model",
+      "k026": "Select or type model name",
+      "k027": "Press enter to use \"",
+      "k028": "Loading models...",
+      "k029": "Custom Prompt",
+      "k030": "Enter your custom prompt here",
+      "k031": "Max Context Characters",
+      "k032": "Maximum number of characters (think 4 characters per token)\n                    to send to the AI model.",
+      "k033": "Usually, OpenAI models support up to 200k tokens, which is\n                    roughly 1M characters.",
+      "k034": "We'll use this for UI purposes to show you how much you\n                    can send.",
+      "k035": "Cancel",
+      "k036": "Cannot delete default preset",
+      "k037": "Please set another preset as default first",
+      "k038": "Preset not found",
+      "k039": "The preset you're trying to delete doesn't exist",
+      "k040": "Preset deleted",
+      "k041": "The preset has been removed successfully",
+      "k042": "Error deleting preset",
+      "k043": "Something went wrong while deleting the preset",
+      "k044": "Default preset updated",
+      "k045": "The preset has been set as default",
+      "k046": "Error updating default preset",
+      "k047": "Something went wrong while updating the default preset",
+      "k048": "AI Settings",
+      "k049": "Configure AI models and preferences",
+      "k050": "No AI presets yet",
+      "k051": "Create your first AI preset to get started with intelligent features.\n            Presets allow you to quickly switch between different AI configurations.",
+      "k052": "Create Your First Preset",
+      "k053": "preset",
+      "k054": "Default preset configured",
+      "k055": "Create Preset",
+      "k056": "default",
+      "k057": "Provider:",
+      "k058": "Model:",
+      "k059": "Context:",
+      "k060": "chars",
+      "k061": "Configuration incomplete",
+      "k062": "Duplicate",
+      "k063": "Remove",
+      "k064": "Are you sure?",
+      "k065": "This action cannot be undone. This will permanently delete the\n              preset \"",
+      "k066": "Change default preset?",
+      "k067": "This will set \"",
+      "k068": "\" as the default preset and apply its settings.\n              The current default preset will remain but will no longer be the default."
+    },
+    "components_settings_connections_section": {
+      "k001": "Claude Desktop",
+      "k002": "by Anthropic",
+      "k003": "v",
+      "k004": "REST API",
+      "k005": "MCP Server",
+      "k006": "AI Agents",
+      "k007": "SDK",
+      "k008": "All Docs"
+    },
+    "components_settings_disk_usage_section": {
+      "k001": "Disk Usage",
+      "k002": "Monitor storage usage for your Screenpipe data",
+      "k003": "Failed to load disk usage:",
+      "k004": "Retry",
+      "k005": "Storage usage at ~/.screenpipe",
+      "k006": "Calculating...",
+      "k007": "Data",
+      "k008": "Cache",
+      "k009": "Free",
+      "k010": "Media Files",
+      "k011": "Video",
+      "k012": "Audio",
+      "k013": "Total",
+      "k014": "Other Files",
+      "k015": "Database",
+      "k016": "Logs",
+      "k017": "⚠️ Logs are large. Delete old ones at ~/.screenpipe/*.log"
+    },
+    "components_settings_feedback_section": {
+      "k001": "Feedback",
+      "k002": "Help us improve screenpipe",
+      "k003": "Share your thoughts",
+      "k004": "Logs are included automatically",
+      "k005": "Feature ideas",
+      "k006": "Vote or submit requests",
+      "k007": "screenpi.pe/ideas →",
+      "k008": "GitHub issues",
+      "k009": "Bugs & technical issues",
+      "k010": "Open →"
+    },
+    "components_settings_obsidian_sync_card": {
+      "k001": "Obsidian sync completed",
+      "k002": "Your activity has been synced to Obsidian",
+      "k003": "Obsidian sync failed",
+      "k004": "Select Notes Folder",
+      "k005": "No folder selected",
+      "k006": "Please select a folder first",
+      "k007": "Login required",
+      "k008": "Please log in to use Obsidian sync",
+      "k009": "Sync failed",
+      "k010": "Scheduler started",
+      "k011": "Failed to start scheduler",
+      "k012": "Scheduler stopped",
+      "k013": "Opened Obsidian",
+      "k014": "Vault not found in Obsidian registry. You may need to open it manually.",
+      "k015": "Failed to open Obsidian",
+      "k016": "Make sure Obsidian is installed",
+      "k017": "Obsidian Sync",
+      "k018": "● auto",
+      "k019": "Sync screen activity to markdown notes. Powered by Claude AI.",
+      "k020": "Cancel",
+      "k021": "Sync Now",
+      "k022": "Open",
+      "k023": "Notes folder",
+      "k024": "Obsidian vault detected",
+      "k025": "Folder OK (not an Obsidian vault)",
+      "k026": "Subfolder",
+      "k027": "Hours to sync",
+      "k028": "Last 1h",
+      "k029": "Last 2h",
+      "k030": "Last 4h",
+      "k031": "Last 8h",
+      "k032": "Last 24h",
+      "k033": "Auto-sync",
+      "k034": "Manual",
+      "k035": "15 min",
+      "k036": "30 min",
+      "k037": "1 hour",
+      "k038": "2 hours",
+      "k039": "Custom instructions",
+      "k040": "Optional: how to structure notes, what to focus on...",
+      "k041": "Last:",
+      "k042": "Next:",
+      "k043": "screenpipe/logs"
+    },
+    "components_settings_pricing_toggle": {
+      "k001": "monthly",
+      "k002": "annual (2 months free)"
+    },
+    "components_settings_recording_settings": {
+      "k001": "Validation errors",
+      "k002": "Please fix all validation errors before applying changes",
+      "k003": "Updating recording settings",
+      "k004": "This may take a few moments...",
+      "k005": "Settings updated successfully",
+      "k006": "Screenpipe has been restarted with new settings",
+      "k007": "Error updating settings",
+      "k008": "Please try again or check the logs for more information",
+      "k009": "Unsaved changes - restart required",
+      "k010": "All settings valid",
+      "k011": "error",
+      "k012": "failed to change data directory.",
+      "k013": "Recording",
+      "k014": "Apply & Restart",
+      "k015": "Screen and audio recording preferences",
+      "k016": "Data directory",
+      "k017": "Path",
+      "k018": "Change",
+      "k019": "Adaptive FPS",
+      "k020": "Boost during activity, reduce when idle",
+      "k021": "fps",
+      "k022": "Video quality",
+      "k023": "Higher quality = larger files",
+      "k024": "Low",
+      "k025": "Balanced",
+      "k026": "High",
+      "k027": "Max",
+      "k028": "Audio chunk duration",
+      "k029": "Audio",
+      "k030": "Transcription engine",
+      "k031": "Select engine",
+      "k032": "Screenpipe Cloud",
+      "k033": "Qwen3-ASR (Local)",
+      "k034": "Whisper Tiny",
+      "k035": "Whisper Tiny Quantized",
+      "k036": "Whisper Large V3",
+      "k037": "Whisper Large V3 Quantized",
+      "k038": "Whisper Large V3 Turbo",
+      "k039": "Whisper Large V3 Turbo Quantized",
+      "k040": "Deepgram",
+      "k041": "Deepgram API key",
+      "k042": "Qwen3-ASR base URL (e.g. http://127.0.0.1:7800)",
+      "k043": "Realtime transcription",
+      "k044": "Stream partial transcripts while recording",
+      "k045": "Engine",
+      "k046": "Window (seconds)",
+      "k047": "Follow system default",
+      "k048": "Auto-switch when you change default device",
+      "k049": "Audio devices",
+      "k050": "Search devices...",
+      "k051": "No devices found.",
+      "k052": "Default",
+      "k053": "Languages",
+      "k054": "Search languages...",
+      "k055": "No languages found.",
+      "k056": "Disable audio recording",
+      "k057": "Turn off audio completely",
+      "k058": "Voice detection sensitivity",
+      "k059": "Video",
+      "k060": "Disable screen recording",
+      "k061": "Turn off screen capture completely",
+      "k062": "Use all monitors",
+      "k063": "Record from all available monitors",
+      "k064": "Monitors",
+      "k065": "OCR engine",
+      "k066": "Select",
+      "k067": "Apple Native",
+      "k068": "Windows Native",
+      "k069": "Tesseract",
+      "k070": "PII removal",
+      "k071": "Redact emails, phones, SSNs, credit cards",
+      "k072": "UI Events",
+      "k073": "UI event capture",
+      "k074": "Keyboard, mouse, and clipboard events",
+      "k075": "Filtering",
+      "k076": "Ignored windows",
+      "k077": "Select windows to ignore...",
+      "k078": "Included windows",
+      "k079": "Whitelist (optional)...",
+      "k080": "Ignored URLs",
+      "k081": "e.g. wellsfargo.com, chase.com...",
+      "k082": "Short patterns may over-match. Use specific domains.",
+      "k083": "System",
+      "k084": "Server port",
+      "k085": "Requires restart",
+      "k086": "Analytics",
+      "k087": "Anonymous usage data",
+      "k088": "Chinese mirror",
+      "k089": "For users in China",
+      "k090": "s",
+      "k091": "x"
+    },
+    "components_settings_shortcut_row": {
+      "k001": "shortcut enabled",
+      "k002": "error updating shortcut",
+      "k003": "failed to register shortcut. please try a different combination.",
+      "k004": "shortcut disabled"
+    },
+    "components_settings_shortcut_section": {
+      "k001": "Shortcuts",
+      "k002": "Keyboard shortcuts and hotkeys",
+      "k003": "toggle screenpipe overlay",
+      "k004": "toggle ai chat",
+      "k005": "open search",
+      "k006": "start recording",
+      "k007": "stop recording",
+      "k008": "start audio recording",
+      "k009": "stop audio recording",
+      "k010": "Show shortcut reminder",
+      "k011": "Overlay showing the screenpipe shortcut"
+    },
+    "components_settings_sync_settings": {
+      "k001": "Zero-Knowledge Encryption",
+      "k002": "Your data is encrypted before it leaves your device. We can never see your data.",
+      "k003": "Access Anywhere",
+      "k004": "Search and access your memory from any device.",
+      "k005": "Automatic Backup",
+      "k006": "Never lose your data. Continuous sync keeps everything safe.",
+      "k007": "Cloud Sync",
+      "k008": "Sync your Screenpipe data across all your devices with end-to-end encryption",
+      "k009": "Screenpipe Pro",
+      "k010": "50GB storage · 3 devices · Priority support",
+      "k011": "$588/year - Save 50%",
+      "k012": "Monthly",
+      "k013": "Annual",
+      "k014": "Get Cloud Sync",
+      "k015": "Please log in to subscribe",
+      "k016": "Log in to continue",
+      "k017": "Learn how encryption works →",
+      "k018": "Password too short",
+      "k019": "Password must be at least 8 characters",
+      "k020": "Enter Your Encryption Password",
+      "k021": "Enter the password you use for Cloud Sync.\n          If this is your first device, create a new password.",
+      "k022": "Encryption Password",
+      "k023": "Enter your encryption password",
+      "k024": "Important:",
+      "k025": "If you forget this password, your cloud data cannot be recovered.\n            Consider using a password manager.",
+      "k026": "Sync your data across devices with end-to-end encryption",
+      "k027": "Syncing your data...",
+      "k028": "Sync Now",
+      "k029": "storage",
+      "k030": "devices",
+      "k031": "Everything syncs automatically in the background. Screen recordings, audio, and transcriptions.\n              Uses ~0.8 GB per monitor per day.",
+      "k032": "Your Devices",
+      "k033": "This device",
+      "k034": "This is your first synced device",
+      "k035": "Install Screenpipe on another device and log in with the same account to see it here",
+      "k036": "Danger Zone",
+      "k037": "Delete Cloud Data",
+      "k038": "Delete All Cloud Data?",
+      "k039": "This will permanently delete all your synced data from the\n                    cloud. This action cannot be undone. Your local data will\n                    not be affected.",
+      "k040": "Cancel",
+      "k041": "Delete Forever",
+      "k042": "subscription detected",
+      "k043": "you can now set up your encryption password",
+      "k044": "please log in first",
+      "k045": "you need to be logged in to subscribe",
+      "k046": "checkout opened",
+      "k047": "complete your purchase in the browser, then return here",
+      "k048": "subscription activated",
+      "k049": "failed to start checkout",
+      "k050": "cloud sync enabled",
+      "k051": "your data is now syncing securely",
+      "k052": "failed to initialize sync",
+      "k053": "failed to update sync",
+      "k054": "sync started",
+      "k055": "syncing your data to the cloud",
+      "k056": "sync complete",
+      "k057": "your data has been synced",
+      "k058": "sync failed",
+      "k059": "failed to update settings",
+      "k060": "device removed",
+      "k061": "the device has been unlinked from your sync",
+      "k062": "failed to remove device",
+      "k063": "cloud data deleted",
+      "k064": "all your cloud data has been permanently deleted",
+      "k065": "failed to delete data"
+    },
+    "components_share_logs_button": {
+      "k001": "Copy share link",
+      "k002": "Dismiss",
+      "k003": "video capture failed",
+      "k004": "could not record last 5 minutes",
+      "k005": "sharing failed",
+      "k006": "feedback sent",
+      "k007": "thanks for your feedback!",
+      "k008": "describe your feedback or issue...",
+      "k009": "screenshot",
+      "k010": "recording",
+      "k011": "5m",
+      "k012": "attach last 5 minutes of screen recording",
+      "k013": "Screenshot preview",
+      "k014": "send feedback"
+    },
+    "components_speaker_assign_popover": {
+      "k001": "Speaker assigned",
+      "k002": "Error",
+      "k003": "Failed to assign speaker. Please try again.",
+      "k004": "Marked as noise",
+      "k005": "This audio will be ignored in future processing.",
+      "k006": "Failed to mark as noise. Please try again.",
+      "k007": "assign speaker",
+      "k008": "Type speaker name...",
+      "k009": "Create \"",
+      "k010": "This is just noise (nobody speaking)"
+    },
+    "components_splash_screen": {
+      "k001": "screenpipe Logo",
+      "k002": "screenpipe",
+      "k003": "Your AI-powered digital memory"
+    },
+    "components_sql_autocomplete_input": {
+      "k001": "no results found"
+    },
+    "components_standalone_chat": {
+      "k001": "Search screenpipe's recorded content: screen text (OCR), audio transcriptions, and UI elements.\n\n**MANDATORY**: start_time is REQUIRED for every search. Database has 600k+ entries - searches without time bounds WILL timeout.\n\nRULES:\n- ALWAYS include start_time (required) - default to 1-2 hours ago\n- Use app_name filter whenever user mentions an app\n- Keep limit=5-10, never higher initially\n- If query times out, retry with shorter time range (30 mins)",
+      "k002": "Search keywords. Be specific. Optional but recommended.",
+      "k003": "Filter by type. 'input' for UI events (clicks, keystrokes).",
+      "k004": "Max results (1-20). Default: 10",
+      "k005": "ISO 8601 UTC start time. REQUIRED.",
+      "k006": "ISO 8601 UTC end time.",
+      "k007": "Filter by app name.",
+      "k008": "Filter by window title.",
+      "k009": "Filter audio by speaker name.",
+      "k010": "Today",
+      "k011": "Yesterday",
+      "k012": "Last 7 Days",
+      "k013": "Older",
+      "k014": "speaker",
+      "k015": "Request timed out. Check if Pi is running correctly.",
+      "k016": "Processing...",
+      "k017": "I couldn't generate a response.",
+      "k018": "Login"
+    },
+    "components_status_permission_buttons": {
+      "k001": "restart required",
+      "k002": "please restart the app to apply screen recording permission",
+      "k003": "error",
+      "k004": "allow",
+      "k005": "access"
+    },
+    "components_store_credit_purchase_dialog": {
+      "k001": "insufficient credits",
+      "k002": "you need",
+      "k003": "credits but only have",
+      "k004": "monthly",
+      "k005": "unlimited screenpipe cloud, priority support",
+      "k006": "$20/mo",
+      "k007": "one-time",
+      "k008": "50 credits",
+      "k009": "if credits not updating, please refresh page"
+    },
+    "components_update_banner": {
+      "k001": "installing update...",
+      "k002": "screenpipe will restart automatically",
+      "k003": "update failed",
+      "k004": "please try again or download manually",
+      "k005": "available",
+      "k006": "screenpipe",
+      "k007": "is available",
+      "k008": "v"
+    },
+    "components_update_notification": {
+      "k001": "Screenpipe Update Available"
+    },
+    "components_updater": {
+      "k001": "Update Now!",
+      "k002": "Updating...",
+      "k003": "Update complete",
+      "k004": "Relaunching application",
+      "k005": "Update failed",
+      "k006": "An error occurred during the update"
+    },
+    "components_upgrade_dialog": {
+      "k001": "$228/year",
+      "k002": "save 34%",
+      "k003": "unlimited queries, all models, cloud sync, priority support",
+      "k004": "$29/mo",
+      "k005": "sign in for more",
+      "k006": "get 50 queries/day + access to sonnet",
+      "k007": "wait until",
+      "k008": "your free queries will reset automatically"
+    }
+  },
+  "chat": {
+    "attachedFrameAlt": "Attached frame",
+    "contextFromSearch": "context from search",
+    "copyMessage": "Copy message",
+    "dropzone": {
+      "subtitle": "PNG, JPG, GIF, or WebP",
+      "title": "Drop your image here"
+    },
+    "empty": {
+      "example1": "\"What did I do in the last hour?\"",
+      "example2": "\"Find my Slack messages\"",
+      "subtitle": "Search your recordings, transcriptions, and interactions",
+      "title": "Ask about your screen activity"
+    },
+    "goToSettings": "Go to Settings",
+    "header": {
+      "history": "History",
+      "historyTitle": "Chat history",
+      "newChat": "New",
+      "newChatTitle": "New chat",
+      "subtitle": "Screen Activity Assistant",
+      "title": "Pipe AI"
+    },
+    "history": {
+      "messagesCount": "{{count}} messages",
+      "noHistory": "No chat history yet",
+      "noMatches": "No matching conversations",
+      "searchPlaceholder": "Search conversations...",
+      "title": "Chat History"
+    },
+    "input": {
+      "pastedAlt": "Pasted",
+      "placeholder": "Ask about your screen... (type @ for filters, paste images)"
+    },
+    "mentions": {
+      "audioOnly": "audio/meetings only",
+      "categories": {
+        "apps": "apps",
+        "contentType": "content type",
+        "speakers": "speakers",
+        "time": "time"
+      },
+      "lastHour": "past hour",
+      "lastWeek": "past 7 days",
+      "screenOnly": "screen text only",
+      "searchingSpeakers": "Searching speakers...",
+      "today": "today's activity",
+      "uiEvents": "UI events (clicks, keys)",
+      "yesterday": "yesterday"
+    },
+    "newChat": "New Chat",
+    "pi": {
+      "done": "Done",
+      "failedToStart": "Failed to start Pi",
+      "notRunning": "Pi not running",
+      "pleaseWait": "Please wait for Pi to start"
+    },
+    "processing": "Processing...",
+    "toolCall": {
+      "error": "error",
+      "input": "input",
+      "output": "output"
+    },
+    "upgradeNow": "upgrade now"
+  },
+  "cliCommand": {
+    "copy": "Copy to Clipboard",
+    "description": "you can use this CLI command to start screenpipe with the current settings.",
+    "title": "CLI command",
+    "toastDescription": "The CLI command has been copied to your clipboard.",
+    "toastTitle": "CLI command copied"
+  },
+  "common": {
+    "appName": "screenpipe",
+    "cancel": "Cancel",
+    "close": "Close",
+    "continue": "Continue",
+    "dark": "Dark",
+    "delete": "Delete",
+    "download": "Download",
+    "downloadBetaDescription": "Download the beta app to run it alongside stable",
+    "edit": "Edit",
+    "english": "English",
+    "justNow": "just now",
+    "language": "Language",
+    "light": "Light",
+    "loading": "Loading...",
+    "open": "Open",
+    "openingBetaDownload": "Opening beta download",
+    "save": "Save",
+    "saved": "Saved",
+    "search": "Search",
+    "simplifiedChinese": "Simplified Chinese",
+    "system": "System",
+    "unavailable": "unavailable",
+    "updated": "Updated"
+  },
+  "dialogs": {
+    "breakingChanges": {
+      "deleteAll": "delete all pipes",
+      "deleting": "deleting...",
+      "discord": "discord",
+      "intro": "we've completely redesigned the pipe system from the ground up to make it more powerful and efficient. this is a breaking change that requires action from you.",
+      "purgeErrorDescription": "error: {{error}}...",
+      "purgeErrorTitle": "error deleting pipes",
+      "purgeFailedDescription": "error: {{error}}...",
+      "purgeFailedTitle": "failed to purge pipes",
+      "purgedDescription": "you can now reinstall the updated pipes from the store",
+      "purgedTitle": "all pipes deleted",
+      "requiredActions": "required actions:",
+      "step1": "delete all your existing pipes using the button below",
+      "step2": "reinstall the pipes you need from the updated collection",
+      "supportPrefix": "face any issues? DM us on",
+      "title": "critical update: new pipe system available",
+      "warning": "clicking 'delete all pipes' will remove all your existing pipes. don't worry, you can reinstall them from the store afterwards."
+    },
+    "changelog": {
+      "title": "Changelog"
+    },
+    "login": {
+      "action": "login",
+      "description": "please login to continue. you will be redirected to screenpi.pe",
+      "title": "login required"
+    }
+  },
+  "emptyScreen": {
+    "subtitle": "Click on a suggestion or type your own query",
+    "suggestions": [
+      "Summarize last 15 mins audio conversation with action items",
+      "Write instructions to reproduce my engineering work from last 15 mins",
+      "Look at my data from last 15 mins and tell me how i can become a better programmer",
+      "Create a table of everything I did in the last 15 mins",
+      "Create a bullet list of everything I did in the last 15 mins with timestamps and path to the video",
+      "Show me a video of what i was doing at 8.11 am (take file_path and put it in an inline code block)"
+    ],
+    "title": "Get started with Screenpipe"
+  },
+  "featureRequestLink": {
+    "text": "want to be featured here? reach out"
+  },
+  "home": {
+    "permissions": {
+      "audioRecording": "Audio Recording",
+      "description": "Ensure screenpipe has the necessary permissions to function properly",
+      "screenRecording": "Screen Recording",
+      "title": "System Permissions"
+    },
+    "serverControl": {
+      "description": "Start or restart the screenpipe server",
+      "start": "Start Server",
+      "starting": "Starting...",
+      "title": "Server Control"
+    },
+    "serverNotActive": {
+      "description": "The screenpipe server is not running. Start the server or check permissions to continue.",
+      "title": "Server Not Active"
+    },
+    "status": {
+      "connecting": "connecting to screenpipe...",
+      "reconnecting": "reconnecting...",
+      "startingUp": "starting up..."
+    },
+    "toasts": {
+      "restartFailedDescription": "failed to restart screenpipe server. please check the logs.",
+      "restartFailedTitle": "restart failed",
+      "restartingServerTitle": "restarting server",
+      "serverRestartedDescription": "screenpipe server has been restarted successfully.",
+      "serverRestartedTitle": "server restarted",
+      "startingServerDescription": "starting screenpipe server...",
+      "stoppingServerDescription": "stopping screenpipe server..."
+    }
+  },
+  "inbox": {
+    "clearAll": "clear all",
+    "dismiss": "dismiss",
+    "expand": "expand",
+    "markAllAsRead": "mark all as read",
+    "noNewMessages": "no new messages",
+    "showLess": "show less",
+    "showMore": "show more",
+    "title": "inbox messages"
+  },
+  "notFound": {
+    "description": "Could not find requested resource",
+    "title": "Not Found"
+  },
+  "onboarding": {
+    "login": {
+      "continueWithoutAccount": "continue without account",
+      "footer": "your data stays on your device.",
+      "manageAccount": "manage account",
+      "noAccountSubtitle": "optional sign in unlocks: cloud AI, settings sync, priority support",
+      "noAccountTitle": "no account needed to use screenpipe",
+      "signInOptional": "sign in (optional)",
+      "signedInAs": "signed in as {{email}}",
+      "welcomeSubtitle": "100% local. your data never leaves your device.",
+      "welcomeTitle": "welcome to screenpipe"
+    },
+    "shortcuts": {
+      "back": "Back",
+      "items": {
+        "showScreenpipeShortcut": {
+          "description": "Quickly toggle the screenpipe interface",
+          "title": "Show/Hide screenpipe"
+        },
+        "startRecordingShortcut": {
+          "description": "Begin screen recording",
+          "title": "Start Recording"
+        },
+        "stopRecordingShortcut": {
+          "description": "End screen recording",
+          "title": "Stop Recording"
+        }
+      },
+      "recording": "recording...",
+      "subtitle": "Customize your keyboard shortcuts to boost your productivity",
+      "title": "Keyboard Shortcuts",
+      "toast": {
+        "disabledDescription": "{{name}} disabled",
+        "disabledTitle": "Shortcut disabled",
+        "errorDisableDescription": "Failed to disable shortcut. Please try again.",
+        "errorDisableTitle": "Error disabling shortcut",
+        "errorUpdateDescription": "Failed to register shortcut. Please try a different combination.",
+        "errorUpdateTitle": "Error updating shortcut",
+        "updatedDescription": "{{name}} set to {{keys}}",
+        "updatedTitle": "Shortcut updated"
+      },
+      "unassigned": "Unassigned"
+    },
+    "status": {
+      "permissions": {
+        "accessibility": "accessibility",
+        "continueAnyway": "continue anyway →",
+        "enable": "enable",
+        "microphone": "microphone",
+        "screenRecording": "screen recording"
+      },
+      "progress": {
+        "audio": "audio",
+        "engine": "engine",
+        "permissions": "permissions",
+        "vision": "vision"
+      },
+      "stuck": {
+        "help": "help",
+        "logs": "logs",
+        "sendLogs": "send logs",
+        "sent": "sent",
+        "skip": "skip →"
+      }
+    },
+    "welcome": {
+      "buttons": {
+        "getStarted": "get started",
+        "signInCloud": "sign in for cloud features"
+      },
+      "features": {
+        "records": "records everything locally",
+        "search": "AI-powered search",
+        "timeline": "visual timeline"
+      },
+      "phases": {
+        "ai": {
+          "label": "AI ready",
+          "sublabel": "ask anything"
+        },
+        "audio": {
+          "label": "capturing audio",
+          "sublabel": "transcription"
+        },
+        "recording": {
+          "label": "recording screen",
+          "sublabel": "OCR + context"
+        },
+        "timeline": {
+          "label": "building timeline",
+          "sublabel": "searchable history"
+        }
+      },
+      "searchResult": {
+        "answer": "John mentioned the <highlight>Q3 deadline is August 15th</highlight>",
+        "query": "\"what did john say about the deadline?\"",
+        "source": "from: team standup · yesterday 9:34 AM"
+      },
+      "signedIn": "signed in as {{email}}",
+      "subtitle": "AI memory for your screen",
+      "timelineLabel": "timeline",
+      "timelineToday": "today",
+      "trust": "100% local · open source · your data stays yours"
+    }
+  },
+  "permissionRecovery": {
+    "actions": {
+      "fixing": "fixing...",
+      "manual": "manual",
+      "remindMeLater": "remind me later",
+      "resetAndFix": "reset & fix"
+    },
+    "header": {
+      "title": "fix permissions"
+    },
+    "paused": {
+      "subtitle": "some permissions were revoked. this can happen after macos updates.",
+      "title": "recording paused"
+    },
+    "rows": {
+      "accessibility": {
+        "description": "keyboard shortcuts",
+        "label": "accessibility"
+      },
+      "microphone": {
+        "description": "transcribe speech",
+        "label": "microphone"
+      },
+      "screenRecording": {
+        "description": "capture what's on screen",
+        "label": "screen recording"
+      }
+    },
+    "status": {
+      "ok": "ok"
+    },
+    "success": {
+      "subtitle": "recording will resume automatically",
+      "title": "all fixed!"
+    },
+    "tip": {
+      "line1": "tip: \"reset & fix\" removes and re-requests the permission automatically.",
+      "line2": "if that doesn't work, use \"manual\" to toggle it in system settings."
+    }
+  },
+  "pipeLogger": {
+    "title": "Pipe Logs"
+  },
+  "rewind": {
+    "relativeTime": {
+      "yesterdayAt": "yesterday {{time}}"
+    },
+    "search": {
+      "fromRecentActivity": "from your recent activity",
+      "hints": {
+        "askAI": "⌘⏎ ask AI",
+        "close": "esc close",
+        "goToTimeline": "⏎ go to timeline",
+        "navigate": "←→↑↓ navigate"
+      },
+      "loadingSuggestions": "loading suggestions...",
+      "noResults": "no results for \"{{query}}\"",
+      "placeholder": "Search your memory...",
+      "typeToSearch": "type to search your screen history"
+    }
+  },
+  "settings": {
+    "connections": {
+      "claude": {
+        "description": "Search your screen recordings and audio with natural language.",
+        "downloading": "Downloading...",
+        "install": "Install Extension",
+        "openClaude": "Open Claude",
+        "successStrong": "Screenpipe is now connected to Claude!",
+        "successText": "Try asking Claude: \"What did I do in the last 5 minutes?\" or \"Search my screen for meetings today\""
+      },
+      "downloadError": {
+        "message": "Failed to download extension. Please try again.",
+        "title": "Download Error"
+      },
+      "installed": "installed",
+      "learnBuild": {
+        "agentsDesc": "Automate workflows",
+        "docsDesc": "Full documentation",
+        "mcpDesc": "Cursor, Windsurf",
+        "restApiDesc": "Query data via HTTP",
+        "sdkDesc": "TS & Python",
+        "title": "Learn & Build"
+      },
+      "subtitle": "Connect to AI assistants and other apps",
+      "title": "Connections"
+    },
+    "general": {
+      "autoStart": {
+        "description": "Launch when your computer starts",
+        "title": "Auto-start"
+      },
+      "autoUpdate": {
+        "description": "Install updates automatically",
+        "title": "Auto-update"
+      },
+      "beta": {
+        "description": "Runs alongside stable",
+        "title": "Beta Version"
+      },
+      "language": {
+        "description": "UI language (takes effect immediately)",
+        "title": "Language"
+      },
+      "showOverlayRecording": {
+        "description": "Let OBS, Screen Studio capture the overlay",
+        "title": "Show Overlay in Screen Recording",
+        "toastDescription": "press the shortcut to open the overlay with the new setting.",
+        "toastOffTitle": "overlay hidden from screen recorders",
+        "toastOnTitle": "overlay visible to screen recorders"
+      },
+      "subtitle": "App preferences and behavior",
+      "theme": {
+        "dark": "Dark theme",
+        "light": "Light theme",
+        "system": "Use system preference",
+        "title": "Theme"
+      },
+      "timelineMode": {
+        "description": "Reopen timeline to apply",
+        "overlay": "Overlay",
+        "overlayDesc": "Floating panel",
+        "title": "Timeline Mode",
+        "toastDescription": "press the shortcut to open timeline in {{mode}} mode.",
+        "toastTitle": "overlay mode updated",
+        "window": "Window",
+        "windowDesc": "Resizable window"
+      },
+      "title": "General"
+    },
+    "loading": "Loading settings...",
+    "sections": {
+      "account": {
+        "description": "User account and authentication",
+        "label": "Account"
+      },
+      "ai": {
+        "description": "AI models and processing options",
+        "label": "AI Settings"
+      },
+      "cloudSync": {
+        "description": "Sync your data across devices",
+        "label": "Cloud Sync"
+      },
+      "connections": {
+        "description": "Connect to AI assistants like Claude",
+        "label": "Connections"
+      },
+      "diskUsage": {
+        "description": "Monitor storage usage for Screenpipe data",
+        "label": "Disk Usage"
+      },
+      "feedback": {
+        "description": "Report issues or share suggestions",
+        "label": "Send Feedback"
+      },
+      "general": {
+        "description": "Basic app settings and preferences",
+        "label": "General"
+      },
+      "recording": {
+        "description": "Screen and audio recording settings",
+        "label": "Recording"
+      },
+      "shortcuts": {
+        "description": "Keyboard shortcuts and hotkeys",
+        "label": "Shortcuts"
+      }
+    },
+    "title": "Settings"
+  },
+  "shortcutReminder": {
+    "hideTitle": "Hide shortcut reminder"
+  },
+  "themeToggle": {
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "switchToMode": "Switch to {{mode}} mode",
+    "toggle": "Toggle theme"
+  }
+}

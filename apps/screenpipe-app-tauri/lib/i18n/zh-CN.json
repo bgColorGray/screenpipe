@@ -1,0 +1,1364 @@
+{
+  "auto": {
+    "components_cli_command_dialog": {
+      "k001": "cmd",
+      "k002": "电源外壳"
+    },
+    "components_conversation_bubble": {
+      "k001": "麦克风",
+      "k002": "输出",
+      "k003": "（无转录）"
+    },
+    "components_deeplink_handler": {
+      "k001": "已登录！",
+      "k002": "您已登录",
+      "k003": "加载用户失败",
+      "k004": "导航到时间戳",
+      "k005": "无效的时间戳",
+      "k006": "无法解析时间线链接",
+      "k007": "开始录制",
+      "k008": "屏幕录制已启动",
+      "k009": "停止录制",
+      "k010": "屏幕录制已停止"
+    },
+    "components_dev_mode_settings": {
+      "k001": "错误",
+      "k002": "无法保存开发模式设置",
+      "k003": "正在启动 screenpipe",
+      "k004": "请稍候...",
+      "k005": "screenpipe 已启动",
+      "k006": "screenpipe 正在运行。",
+      "k007": "无法启动 screenpipe。",
+      "k008": "停止 screenpipe",
+      "k009": "screenpipe 已停止",
+      "k010": "screenpipe 现已停止。",
+      "k011": "无法停止 screenpipe。",
+      "k012": "启用开发模式",
+      "k013": "on = 使用 CLI 进行更多控制",
+      "k014": "在开发模式下，后端不会",
+      "k015": "启动应用程序时自动启动",
+      "k016": "停止",
+      "k017": "停止 screenpipe 后端",
+      "k018": "启动",
+      "k019": "开始 screenpipe 录制",
+      "k020": "手动开始或停止 screenpipe 录制",
+      "k021": "（开发模式关闭时自动启动）"
+    },
+    "components_log_file_button": {
+      "k001": "错误",
+      "k002": "无法打开日志文件",
+      "k003": "搜索值",
+      "k004": "在默认应用程序中打开",
+      "k005": "读取日志文件失败",
+      "k006": "查看",
+      "k007": "日志文件",
+      "k008": "从列表中选择一个日志文件",
+      "k009": "发送日志",
+      "k010": "尚未找到日志文件，请稍后再回来"
+    },
+    "components_log_viewer_v2": {
+      "k001": "清除日志"
+    },
+    "components_model_download_tracker": {
+      "k001": "下载模型",
+      "k002": "安装 ffmpeg",
+      "k003": "已安装 ffmpeg",
+      "k004": "ffmpeg 已准备好使用",
+      "k005": "模型已下载",
+      "k006": "模型已准备好使用"
+    },
+    "components_notification_handler": {
+      "k001": "欢迎来到 screenpipe"
+    },
+    "components_onboarding_api_setup": {
+      "k001": "未找到 AI 预设",
+      "k002": "请创建至少一个 AI 预设",
+      "k003": "验证 AI 提供商",
+      "k004": "请稍候...",
+      "k005": "你是一个会讲小笑话的得力助手。",
+      "k006": "验证 AI 提供商时出错",
+      "k007": "AI 提供商已成功验证",
+      "k008": "你都准备好了！",
+      "k009": "screenpipe-标志",
+      "k010": "设置您的 ai 设置",
+      "k011": "没有 api 密钥？本地设置 ollama"
+    },
+    "components_onboarding_dev_configuration": {
+      "k001": "开始使用 screenpipe cli，",
+      "k002": "要使用 screenpipe cli，请使用管理员权限打开 cmd 并导航到“%LOCALAPPDATA%\\screenpipe”或运行此命令以查看所有设置参数",
+      "k003": "使用自定义参数启动 screenpipe，",
+      "k004": "查看 cli 参数后，选择您的设置选项并根据您的偏好启动 screenpipe。根据需要替换参数。例如：",
+      "k005": "要使用 screenpipe cli，请打开终端并导航到“/Applications/screenpipe.app/Contents/MacOS/”或运行此命令以查看所有设置参数",
+      "k006": "使用自定义参数启动 screenpipe",
+      "k007": "打开终端并导航到安装目录（通常为 /usr/local/bin）或运行此命令，这将根据您的喜好显示设置 screenpipe 的所有参数。",
+      "k008": "screenpipe-标志",
+      "k009": "screenpipe 处于开发模式",
+      "k010": "通过使用 cli，",
+      "k011": "您可以手动配置和管理高级后端流程\n            定制和调试。",
+      "k012": "通过 cli 运行 screenpipe 后端：",
+      "k013": "了解有关 screenpipe args 和 api 的更多信息",
+      "k014": "注意：如果您使用开发模式，您将必须启动并维护\n        在终端中自己记录过程"
+    },
+    "components_onboarding_dev_or_non_dev": {
+      "k001": "标准模式",
+      "k002": "screenpipe 为您打理一切，让一切变得轻松无压力。",
+      "k003": "开发模式",
+      "k004": "在 UI 之上运行 CLI，并自定义 screenpipe 以满足您的需求。",
+      "k005": "成功",
+      "k006": "开发模式启用成功",
+      "k007": "screenpipe 后端处于标准模式",
+      "k008": "错误",
+      "k009": "screenpipe-标志",
+      "k010": "您更喜欢如何使用 screenpipe？"
+    },
+    "components_onboarding_explain_instructions": {
+      "k001": "后台录制",
+      "k002": "screenpipe 在后台安静运行，不间断地捕获您的屏幕和音频活动。",
+      "k003": "时间线视图",
+      "k004": "访问您的时间线以查看按时间顺序组织的当天活动的直观表示。",
+      "k005": "AI 搜索",
+      "k006": "使用自然语言搜索您记录的数据。问一些问题，例如“我昨天做了什么？”",
+      "k007": "自定义设置",
+      "k008": "调整录制首选项、隐私设置和 AI 配置以匹配您的工作流程。",
+      "k009": "显示/隐藏 screenpipe",
+      "k010": "开始录制",
+      "k011": "停止录制",
+      "k012": "一切就绪！ 🎉",
+      "k013": "screenpipe 现已配置完毕并准备好帮助您记住一切。以下是如何充分利用它。",
+      "k014": "快速提示",
+      "k015": "开始正常使用您的计算机。 screenpipe 将在后台构建您的时间线。",
+      "k016": "专业提示：",
+      "k017": "几分钟后回来查看您的第一个记录的活动！",
+      "k018": "返回",
+      "k019": "开始使用 screenpipe"
+    },
+    "components_onboarding_introduction": {
+      "k001": "记录你的屏幕",
+      "k002": "捕获您在计算机上看到和执行的所有操作",
+      "k003": "捕获音频",
+      "k004": "记录对话、会议和所有音频交互",
+      "k005": "创建一个时间线",
+      "k006": "将所有内容组织到易于导航的视觉时间轴中",
+      "k007": "ai 支持的搜索",
+      "k008": "使用 AI 询问有关您记录的数据的问题",
+      "k009": "screenpipe-标志",
+      "k010": "screenpipe",
+      "k011": "您计算机的内存基础设施",
+      "k012": "100% 本地 • 开源",
+      "k013": "它是如何运作的",
+      "k014": "录制",
+      "k015": "时间线",
+      "k016": "搜索",
+      "k017": "开始吧"
+    },
+    "components_onboarding_personalize": {
+      "k001": "最大 AI 援助",
+      "k002": "通过云处理进行完整的 AI 分析以获得最佳结果",
+      "k003": "平衡的 AI 援助",
+      "k004": "良好的 AI 分析和一些本地处理",
+      "k005": "最少的 AI 帮助",
+      "k006": "仅进行本地处理的基本分析",
+      "k007": "受到推崇的",
+      "k008": "screenpipe-标志",
+      "k009": "选择您的 AI 援助级别",
+      "k010": "screenpipe 使用 AI 来帮助您查找和理解您记录的数据。选择您想要多少 AI 帮助。",
+      "k011": "您稍后可以随时在首选项中更改此设置。"
+    },
+    "components_onboarding_pipes": {
+      "k001": "screenpipe-标志",
+      "k002": "screenpipe提示",
+      "k003": "screenpipe 的设计是完全可扩展的，",
+      "k004": "允许您通过自定义管道增强其功能，\n            多功能插件，可简化分析工作流程自动化，\n            管理您捕获的数据。",
+      "k005": "我们为管道提供奖励或让您轻松将其货币化\n            通过 Stripe 和我们的烟斗店！",
+      "k006": "查看我们的文档以创建您自己的管道！"
+    },
+    "components_onboarding_shortcut_gate": {
+      "k001": "录制 ·",
+      "k002": "按查看您的时间表",
+      "k003": "跳过 →",
+      "k004": "s"
+    },
+    "components_onboarding_single_codeblock": {
+      "k001": "复制",
+      "k002": "复制代码"
+    },
+    "components_onboarding_status": {
+      "k001": "[读取文件时出错]",
+      "k002": "screenpipe"
+    },
+    "components_onboarding_timeline_ai_demo": {
+      "k001": "然后与你的历史聊天",
+      "k002": "时间线",
+      "k003": "下午2:00",
+      "k004": "按下",
+      "k005": "这里讨论了什么？",
+      "k006": "在这次会议上你们讨论了",
+      "k007": "第一季度路线图优先事项..."
+    },
+    "components_onboarding_usecases_selection": {
+      "k001": "找到我看到的东西",
+      "k002": "我在屏幕上看到了一些东西，但不记得何时何地",
+      "k003": "记住对话",
+      "k004": "我想回忆一下在会议或电话中所说的话",
+      "k005": "跟踪我的时间",
+      "k006": "我想看看我实际上是如何花时间在电脑上的",
+      "k007": "用我的数据构建",
+      "k008": "我是一名开发人员，想在我的屏幕数据上构建自动化",
+      "k009": "本地 ai 替代品",
+      "k010": "我想要一个私有的本地替代云 ai 工具",
+      "k011": "只是探索",
+      "k012": "我听说过 screenpipe，想看看它有什么作用",
+      "k013": "别的东西",
+      "k014": "用你自己的话告诉我们",
+      "k015": "screenpipe-标志",
+      "k016": "您对 screenpipe 的第一目标是什么？",
+      "k017": "选择对您来说最重要的一个",
+      "k018": "你想做什么？",
+      "k019": "这有助于我们为您构建合适的功能"
+    },
+    "components_onboarding_welcome": {
+      "k001": "正在转录...",
+      "k002": "screenpipe",
+      "k003": "记录"
+    },
+    "components_rewind_ai_presets_selector": {
+      "k001": "姓名",
+      "k002": "输入预设名称",
+      "k003": "OpenAI",
+      "k004": "Ollama",
+      "k005": "自定义",
+      "k006": "Pi",
+      "k007": "API 密钥",
+      "k008": "模型",
+      "k009": "基础 URL",
+      "k010": "你的 API 密钥",
+      "k011": "选择型号",
+      "k012": "俳句 4.5（快）",
+      "k013": "Opus 4.5（强大）",
+      "k014": "最大上下文",
+      "k015": "发送到 ai 型号的最大字符数。",
+      "k016": "k",
+      "k017": "提示词",
+      "k018": "在此输入您的自定义提示",
+      "k019": "姓名为必填项",
+      "k020": "设置未初始化",
+      "k021": "请选择不同的名称",
+      "k022": "已从副本创建新预设",
+      "k023": "您的更改已保存",
+      "k024": "添加了新的预设",
+      "k025": "请先将另一个预设设置为默认值",
+      "k026": "使用 Screenpipe 云需要登录",
+      "k027": "登录",
+      "k028": "需要登录才能使用此预设",
+      "k029": "按下",
+      "k030": "循环预设",
+      "k031": "搜索预设...",
+      "k032": "没有找到预设。",
+      "k033": "受到推崇的",
+      "k034": "默认",
+      "k035": "创建新预设"
+    },
+    "components_rewind_chat_message": {
+      "k001": "导航到时间戳",
+      "k002": "导航失败",
+      "k003": "无法导航至时间线"
+    },
+    "components_rewind_chat_message_actions": {
+      "k001": "复制消息"
+    },
+    "components_rewind_current_frame_timeline": {
+      "k001": "未选择框架",
+      "k002": "在时间轴上选择一个点以查看录制的帧。",
+      "k003": "以前的",
+      "k004": "下一个",
+      "k005": "当前帧"
+    },
+    "components_rewind_date_range_picker": {
+      "k001": "按日期过滤"
+    },
+    "components_rewind_example_search_cards": {
+      "k001": "总结最后一小时的会议",
+      "k002": "总结我的邮件",
+      "k003": "过去一小时花费的时间",
+      "k004": "窗口：",
+      "k005": "应用程序：",
+      "k006": "限制：",
+      "k007": "分钟：",
+      "k008": "开始：",
+      "k009": "screenpipe 未运行。示例被禁用。"
+    },
+    "components_rewind_export_button": {
+      "k001": "未选择任何框架",
+      "k002": "请选择要导出的帧",
+      "k003": "连接超时",
+      "k004": "无法连接到服务器。请再试一次。",
+      "k005": "视频导出",
+      "k006": "您的视频已成功导出",
+      "k007": "下载失败",
+      "k008": "下载视频失败。请再试一次。",
+      "k009": "导出失败",
+      "k010": "无法处理服务器响应",
+      "k011": "连接已关闭",
+      "k012": "服务器连接意外关闭",
+      "k013": "连接错误。请再试一次。",
+      "k014": "导出视频失败。请再试一次。",
+      "k015": "导出视频"
+    },
+    "components_rewind_image_card": {
+      "k001": "加载框架失败"
+    },
+    "components_rewind_mermaid_diagram": {
+      "k001": "图表错误："
+    },
+    "components_rewind_timeline": {
+      "k001": "正在构建你的记忆",
+      "k002": "Screenpipe 正在记录您的屏幕活动。当捕获帧时，您的时间线将显示在此处。",
+      "k003": "录制进行中",
+      "k004": "几分钟后回来查看",
+      "k005": "刷新时间线",
+      "k006": "关闭 (Esc)",
+      "k007": "加载时间线",
+      "k008": "正在获取您录制的帧...",
+      "k009": "按 Esc 或单击 X 关闭",
+      "k010": "寻找框架...",
+      "k011": "连接错误",
+      "k012": "无法访问您的 screenpipe 数据。请确认\n\t\t\t\t\t\t\t\tscreenpipe 已打开。",
+      "k013": "重新加载时间线",
+      "k014": "加载时间线...",
+      "k015": "加载时间线数据失败",
+      "k016": "正在录制...时间线很快就会出现"
+    },
+    "components_rewind_timeline_agents": {
+      "k001": "用 2-3 句话总结这一块活动，重点关注关键事件和模式",
+      "k002": "擅长处理长时间范围，但质量随着时间范围的缩短而下降",
+      "k003": "使用以下部分创建分层摘要：\n                ### 概述\n                （整个时间范围的一段总结，重点回答用户的问题）\n\n                ### 时间线\n                （带有时间戳的块摘要列表）\n\n                ### 模式\n                （跨块的关键模式或见解）",
+      "k004": "分析一切：应用程序、窗口、文本和音频",
+      "k005": "分析所有上下文，包括应用程序、窗口、文本和音频。提供有关用户活动模式的见解",
+      "k006": "专注于应用程序和窗口使用数据",
+      "k007": "分析应用程序和窗口使用模式，关注工作习惯和应用程序转换",
+      "k008": "分析可见文本 (OCR)",
+      "k009": "分析 OCR 文本内容，识别关键主题和正在查看的信息",
+      "k010": "专注于音频转录",
+      "k011": "分析音频转录，识别关键对话和口头内容"
+    },
+    "components_rewind_timeline_ai_panel": {
+      "k001": "OpenAI",
+      "k002": "Ollama",
+      "k003": "自定义",
+      "k004": "Screenpipe 云",
+      "k005": "Pi",
+      "k006": "错误",
+      "k007": "无法生成 AI 响应。请再试一次。",
+      "k008": "询问 AI",
+      "k009": "使用",
+      "k010": "请问这个时间范围..."
+    },
+    "components_rewind_timeline_app_context_popover": {
+      "k001": "分钟·",
+      "k002": "窗口",
+      "k003": "热门网站",
+      "k004": "转录文本",
+      "k005": "更多",
+      "k006": "搜索"
+    },
+    "components_rewind_timeline_audio_transcript": {
+      "k001": "音频转录",
+      "k002": "按设备分组",
+      "k003": "对话线程",
+      "k004": "该时间窗口内没有音频"
+    },
+    "components_rewind_timeline_timeline": {
+      "k001": "放大（或​​捏合/Cmd+滚动）",
+      "k002": "缩小（或捏合/Cmd+滚动）",
+      "k003": "新的",
+      "k004": "录音"
+    },
+    "components_rewind_timeline_timeline_controls": {
+      "k001": "跳转到现在",
+      "k002": "搜索"
+    },
+    "components_rewind_timeline_timeline_dock_section": {
+      "k001": "询问 ai 此事"
+    },
+    "components_rewind_timeline_timeline_search": {
+      "k001": "搜索你的时间线",
+      "k002": "在您的时间线中搜索...",
+      "k003": "建议的搜索"
+    },
+    "components_rewind_timeline_timeline_search_v2": {
+      "k001": "搜索你的时间线",
+      "k002": "在您的时间线中搜索...",
+      "k003": "常用关键词"
+    },
+    "components_rewind_video": {
+      "k001": "正在加载媒体...",
+      "k002": "您的浏览器不支持音频元素。",
+      "k003": "您的浏览器不支持视频标签。"
+    },
+    "components_screenpipe_status": {
+      "k001": "错误",
+      "k002": "无法打开数据目录。",
+      "k003": "正在重启服务器",
+      "k004": "停止 screenpipe 服务器...",
+      "k005": "正在启动 screenpipe 服务器...",
+      "k006": "服务器重新启动",
+      "k007": "screenpipe 服务器已成功重启。",
+      "k008": "重启失败",
+      "k009": "无法重新启动 screenpipe 服务器。请检查日志。",
+      "k010": "无法打开状态对话框。请再试一次。",
+      "k011": "状态",
+      "k012": "screenpipe 状态",
+      "k013": "查看保存的数据",
+      "k014": "screenpipe 服务器未运行",
+      "k015": "服务器似乎已关闭或没有响应",
+      "k016": "服务器控制",
+      "k017": "检查权限",
+      "k018": "确保 screenpipe 具有正常运行所需的权限",
+      "k019": "屏幕录制",
+      "k020": "音频录制",
+      "k021": "状态消息文本",
+      "k022": "状态：",
+      "k023": ", 最后\n                        更新：",
+      "k024": "，最后更新：",
+      "k025": "音频设备"
+    },
+    "components_settings_account_section": {
+      "k001": "条纹相连！",
+      "k002": "您的帐户现已设置用于付款",
+      "k003": "条带设置不完整",
+      "k004": "请完成 Stripe 入门流程",
+      "k005": "无法开始结账",
+      "k006": "帐户",
+      "k007": "管理",
+      "k008": "注销",
+      "k009": "注销",
+      "k010": "登录",
+      "k011": "screenpipe Pro",
+      "k012": "积极的",
+      "k013": "管理订阅",
+      "k014": "加密云同步 — 50GB，3 台设备",
+      "k015": "云转录——更高质量",
+      "k016": "优先支持",
+      "k017": "节省 34%",
+      "k018": "$228/年，按年计费",
+      "k019": "云转录 — 更高质量，节省 2-3GB RAM",
+      "k020": "免费套餐：",
+      "k021": "本地 whisper 转录（使用 ~2GB RAM）"
+    },
+    "components_settings_ai_presets": {
+      "k001": "验证错误",
+      "k002": "请在保存之前修复所有验证错误",
+      "k003": "请输入姓名",
+      "k004": "姓名为必填项",
+      "k005": "预设已创建",
+      "k006": "默认预设已成功创建",
+      "k007": "预设已更新",
+      "k008": "更改已成功保存",
+      "k009": "保存预设时出错",
+      "k010": "保存预设时出现问题",
+      "k011": "获取模型时出错",
+      "k012": "请检查您的 API 密钥",
+      "k013": "返回",
+      "k014": "AI 提供商",
+      "k015": "OpenAI",
+      "k016": "Ollama",
+      "k017": "自定义",
+      "k018": "Pi 代理",
+      "k019": "预设名称",
+      "k020": "输入预设名称",
+      "k021": "定制URL",
+      "k022": "输入自定义 AI URL",
+      "k023": "API 密钥",
+      "k024": "输入您的 AI API 密钥",
+      "k025": "AI 模型",
+      "k026": "选择或输入型号名称",
+      "k027": "按 Enter 键使用“",
+      "k028": "正在加载模型...",
+      "k029": "自定义提示",
+      "k030": "在此输入您的自定义提示",
+      "k031": "最大上下文字符数",
+      "k032": "最大字符数（认为每个标记 4 个字符）\n                    发送到 AI 模型。",
+      "k033": "通常，OpenAI 型号最多支持 200k 代币，即\n                    大约 1M 个字符。",
+      "k034": "我们会将其用于 UI 目的，以向您展示您的收入\n                    可以发送。",
+      "k035": "取消",
+      "k036": "无法删除默认预设",
+      "k037": "请先将另一个预设设置为默认值",
+      "k038": "未找到预设",
+      "k039": "您尝试删除的预设不存在",
+      "k040": "预设已删除",
+      "k041": "预设已成功删除",
+      "k042": "删除预设时出错",
+      "k043": "删除预设时出现问题",
+      "k044": "默认预设已更新",
+      "k045": "预设已设置为默认值",
+      "k046": "更新默认预设时出错",
+      "k047": "更新默认预设时出现问题",
+      "k048": "AI 设置",
+      "k049": "配置 AI 模型和首选项",
+      "k050": "暂无 AI 预设",
+      "k051": "创建您的第一个 AI 预设以开始使用智能功能。\n            预设允许您在不同的 AI 配置之间快速切换。",
+      "k052": "创建您的第一个预设",
+      "k053": "预设",
+      "k054": "已配置默认预设",
+      "k055": "创建预设",
+      "k056": "默认",
+      "k057": "提供商：",
+      "k058": "模型：",
+      "k059": "上下文：",
+      "k060": "字符",
+      "k061": "配置不完整",
+      "k062": "复制",
+      "k063": "消除",
+      "k064": "你确定吗？",
+      "k065": "此操作无法撤消。这将永久删除\n              预设“",
+      "k066": "更改默认预设？",
+      "k067": "这将设置“",
+      "k068": "” 作为默认预设并应用其设置。\n              当前默认预设将保留，但不再是默认预设。"
+    },
+    "components_settings_connections_section": {
+      "k001": "Claude 台式机",
+      "k002": "通过人择",
+      "k003": "v",
+      "k004": "休息 API",
+      "k005": "MCP 服务器",
+      "k006": "AI 代理",
+      "k007": "SDK",
+      "k008": "所有文档"
+    },
+    "components_settings_disk_usage_section": {
+      "k001": "磁盘使用情况",
+      "k002": "监控 Screenpipe 数据的存储使用情况",
+      "k003": "无法加载磁盘使用情况：",
+      "k004": "重试",
+      "k005": "~/.screenpipe 的存储使用情况",
+      "k006": "正在计算...",
+      "k007": "数据",
+      "k008": "缓存",
+      "k009": "免费",
+      "k010": "媒体文件",
+      "k011": "视频",
+      "k012": "音频",
+      "k013": "全部的",
+      "k014": "其他文件",
+      "k015": "数据库",
+      "k016": "日志",
+      "k017": "⚠️ 日志很大。删除 ~/.screenpipe/*.log 中的旧内容"
+    },
+    "components_settings_feedback_section": {
+      "k001": "反馈",
+      "k002": "帮助我们改进screenpipe",
+      "k003": "分享您的想法",
+      "k004": "自动包含日志",
+      "k005": "特色创意",
+      "k006": "投票或提交请求",
+      "k007": "screenpi.pe/ideas →",
+      "k008": "GitHub 问题",
+      "k009": "错误和技术问题",
+      "k010": "打开 →"
+    },
+    "components_settings_obsidian_sync_card": {
+      "k001": "Obsidian 同步完成",
+      "k002": "您的活动已同步到 Obsidian",
+      "k003": "Obsidian 同步失败",
+      "k004": "选择笔记文件夹",
+      "k005": "未选择文件夹",
+      "k006": "请先选择一个文件夹",
+      "k007": "需要登录",
+      "k008": "请登录使用Obsidian同步",
+      "k009": "同步失败",
+      "k010": "调度程序已启动",
+      "k011": "启动调度程序失败",
+      "k012": "调度程序已停止",
+      "k013": "已打开 Obsidian",
+      "k014": "在 Obsidian 注册表中找不到该仓库，你可能需要手动打开。",
+      "k015": "打开 Obsidian 失败",
+      "k016": "确保已安装 Obsidian",
+      "k017": "Obsidian 同步",
+      "k018": "● 汽车",
+      "k019": "将屏幕活动同步到 Markdown 笔记。由 Claude AI 驱动。",
+      "k020": "取消",
+      "k021": "立即同步",
+      "k022": "打开",
+      "k023": "笔记文件夹",
+      "k024": "检测到 Obsidian 仓库",
+      "k025": "文件夹可用（不是 Obsidian 仓库）",
+      "k026": "子文件夹",
+      "k027": "同步时间",
+      "k028": "最后 1 小时",
+      "k029": "最后 2 小时",
+      "k030": "最后 4 小时",
+      "k031": "最后 8 小时",
+      "k032": "最近 24 小时",
+      "k033": "自动同步",
+      "k034": "手动",
+      "k035": "15分钟",
+      "k036": "30分钟",
+      "k037": "1小时",
+      "k038": "2小时",
+      "k039": "定制说明",
+      "k040": "可选：如何构建笔记、重点关注什么......",
+      "k041": "最后的：",
+      "k042": "下一个：",
+      "k043": "screenpipe/日志"
+    },
+    "components_settings_pricing_toggle": {
+      "k001": "每月",
+      "k002": "每年（免费 2 个月）"
+    },
+    "components_settings_recording_settings": {
+      "k001": "验证错误",
+      "k002": "请在应用更改之前修复所有验证错误",
+      "k003": "更新录制设置",
+      "k004": "这可能需要一些时间...",
+      "k005": "设置更新成功",
+      "k006": "Screenpipe 已使用新设置重新启动",
+      "k007": "更新设置时出错",
+      "k008": "请重试或查看日志获取更多信息",
+      "k009": "未保存的更改 - 需要重新启动",
+      "k010": "所有设置有效",
+      "k011": "错误",
+      "k012": "更改数据目录失败。",
+      "k013": "录制",
+      "k014": "应用并重启",
+      "k015": "屏幕和音频录制首选项",
+      "k016": "数据目录",
+      "k017": "路径",
+      "k018": "更改",
+      "k019": "自适应FPS",
+      "k020": "活动时增加，闲置时减少",
+      "k021": "fps",
+      "k022": "视频质量",
+      "k023": "更高的质量=更大的文件",
+      "k024": "低",
+      "k025": "均衡",
+      "k026": "高",
+      "k027": "最大限度",
+      "k028": "音频块持续时间",
+      "k029": "音频",
+      "k030": "转录引擎",
+      "k031": "选择引擎",
+      "k032": "Screenpipe 云",
+      "k033": "Qwen3-ASR（本地）",
+      "k034": "Whisper 微小",
+      "k035": "Whisper 微小量化",
+      "k036": "Whisper 大型 V3",
+      "k037": "Whisper 大型 V3 量化",
+      "k038": "Whisper 大型 V3 涡轮增压",
+      "k039": "Whisper 大型 V3 涡轮量化",
+      "k040": "Deepgram",
+      "k041": "Deepgram API 钥匙",
+      "k042": "Qwen3-ASR 基础 URL（例如 http://127.0.0.1:7800）",
+      "k043": "实时转录",
+      "k044": "录制时传输部分文字记录",
+      "k045": "引擎",
+      "k046": "窗口（秒）",
+      "k047": "遵循系统默认",
+      "k048": "更改默认设备时自动切换",
+      "k049": "音频设备",
+      "k050": "搜索设备...",
+      "k051": "未找到设备。",
+      "k052": "默认",
+      "k053": "语言",
+      "k054": "搜索语言...",
+      "k055": "未找到语言。",
+      "k056": "禁用音频录制",
+      "k057": "完全关闭音频",
+      "k058": "语音检测灵敏度",
+      "k059": "视频",
+      "k060": "禁用屏幕录制",
+      "k061": "完全关闭屏幕捕获",
+      "k062": "使用所有显示器",
+      "k063": "从所有可用的监视器进行记录",
+      "k064": "显示器",
+      "k065": "OCR 引擎",
+      "k066": "选择",
+      "k067": "苹果原生",
+      "k068": "Windows 本机",
+      "k069": "Tesseract",
+      "k070": "PII 去除",
+      "k071": "脱敏邮箱、电话、社保号和信用卡信息",
+      "k072": "用户界面事件",
+      "k073": "用户界面事件捕获",
+      "k074": "键盘、鼠标和剪贴板事件",
+      "k075": "过滤",
+      "k076": "忽略的窗口",
+      "k077": "选择要忽略的窗口...",
+      "k078": "包括窗户",
+      "k079": "白名单（可选）...",
+      "k080": "忽略的 URL",
+      "k081": "例如Wellsfargo.com、chase.com...",
+      "k082": "短模式可能会过度匹配。使用特定域。",
+      "k083": "系统",
+      "k084": "服务器端口",
+      "k085": "需要重新启动",
+      "k086": "分析",
+      "k087": "匿名使用数据",
+      "k088": "中国镜像",
+      "k089": "对于中国用户",
+      "k090": "s",
+      "k091": "x"
+    },
+    "components_settings_shortcut_row": {
+      "k001": "已启用快捷方式",
+      "k002": "更新快捷方式时出错",
+      "k003": "注册快捷方式失败。请尝试不同的组合。",
+      "k004": "快捷方式已禁用"
+    },
+    "components_settings_shortcut_section": {
+      "k001": "快捷方式",
+      "k002": "键盘快捷键和热键",
+      "k003": "切换 screenpipe 覆盖",
+      "k004": "切换 ai 聊天",
+      "k005": "打开搜索",
+      "k006": "开始录制",
+      "k007": "停止录制",
+      "k008": "开始音频录制",
+      "k009": "停止音频录制",
+      "k010": "显示快捷方式提醒",
+      "k011": "显示 screenpipe 快捷方式的叠加层"
+    },
+    "components_settings_sync_settings": {
+      "k001": "零知识加密",
+      "k002": "您的数据在离开您的设备之前会被加密。我们永远看不到您的数据。",
+      "k003": "随处访问",
+      "k004": "从任何设备搜索和访问您的内存。",
+      "k005": "自动备份",
+      "k006": "永远不会丢失您的数据。持续同步可确保一切安全。",
+      "k007": "云同步",
+      "k008": "通过端到端加密在所有设备上同步 Screenpipe 数据",
+      "k009": "screenpipe Pro",
+      "k010": "50GB 存储空间 · 3 台设备 · 优先支持",
+      "k011": "$588/年 - 节省 50%",
+      "k012": "每月",
+      "k013": "年付",
+      "k014": "获取云同步",
+      "k015": "请登录订阅",
+      "k016": "登录以继续",
+      "k017": "了解加密的工作原理 →",
+      "k018": "密码太短",
+      "k019": "密码必须至少为 8 个字符",
+      "k020": "输入您的加密密码",
+      "k021": "输入您用于云同步的密码。\n          如果这是您的第一台设备，请创建一个新密码。",
+      "k022": "加密密码",
+      "k023": "输入您的加密密码",
+      "k024": "重要的：",
+      "k025": "如果您忘记此密码，您的云数据将无法恢复。\n            考虑使用密码管理器。",
+      "k026": "通过端到端加密跨设备同步数据",
+      "k027": "正在同步您的数据...",
+      "k028": "立即同步",
+      "k029": "存储",
+      "k030": "设备",
+      "k031": "所有内容都会在后台自动同步：屏幕录制、音频和转录。\n              每台显示器每天约占用 0.8 GB。",
+      "k032": "您的设备",
+      "k033": "这个装置",
+      "k034": "这是您的第一个同步设备",
+      "k035": "在另一台设备上安装Screenpipe并使用同一帐户登录即可在此处查看",
+      "k036": "危险区",
+      "k037": "删除云数据",
+      "k038": "删除所有云端数据？",
+      "k039": "这将从中永久删除您的所有同步数据\n                    云。此操作无法撤消。您的本地数据将\n                    不受影响。",
+      "k040": "取消",
+      "k041": "永久删除",
+      "k042": "检测到订阅",
+      "k043": "您现在可以设置加密密码",
+      "k044": "请先登录",
+      "k045": "您需要登录才能订阅",
+      "k046": "结帐已打开",
+      "k047": "在浏览器中完成购买，然后返回此处",
+      "k048": "订阅已激活",
+      "k049": "无法开始结账",
+      "k050": "云同步已启用",
+      "k051": "您的数据现已安全同步",
+      "k052": "初始化同步失败",
+      "k053": "更新同步失败",
+      "k054": "同步开始",
+      "k055": "将您的数据同步到云端",
+      "k056": "同步完成",
+      "k057": "您的数据已同步",
+      "k058": "同步失败",
+      "k059": "更新设置失败",
+      "k060": "设备已移除",
+      "k061": "该设备已与您的同步取消关联",
+      "k062": "删除设备失败",
+      "k063": "云数据已删除",
+      "k064": "您的所有云数据已被永久删除",
+      "k065": "删除数据失败"
+    },
+    "components_share_logs_button": {
+      "k001": "复制分享链接",
+      "k002": "解雇",
+      "k003": "视频捕获失败",
+      "k004": "无法录制最后 5 分钟",
+      "k005": "分享失败",
+      "k006": "已发送反馈",
+      "k007": "感谢您的反馈！",
+      "k008": "描述您的反馈或问题...",
+      "k009": "截屏",
+      "k010": "录制",
+      "k011": "5 分钟",
+      "k012": "附上最后 5 分钟的屏幕录制内容",
+      "k013": "截图预览",
+      "k014": "发送反馈"
+    },
+    "components_speaker_assign_popover": {
+      "k001": "指定发言人",
+      "k002": "错误",
+      "k003": "无法分配发言者。请再试一次。",
+      "k004": "标记为噪音",
+      "k005": "该音频将在以后的处理中被忽略。",
+      "k006": "无法标记为噪音。请再试一次。",
+      "k007": "指定发言人",
+      "k008": "输入演讲者姓名...",
+      "k009": "创造 ”",
+      "k010": "这只是噪音（没人说话）"
+    },
+    "components_splash_screen": {
+      "k001": "screenpipe 标志",
+      "k002": "screenpipe",
+      "k003": "由 AI 驱动的数字记忆"
+    },
+    "components_sql_autocomplete_input": {
+      "k001": "没有找到结果"
+    },
+    "components_standalone_chat": {
+      "k001": "搜索 screenpipe 的录制内容：屏幕文本 (OCR)、音频转录和 UI 元素。\n\n**强制**：每次搜索都需要 start_time。数据库有 600k+ 条目 - 没有时间限制的搜索将超时。\n\n规则：\n- 始终包含 start_time（必需） - 默认为 1-2 小时前\n- 每当用户提及应用程序时，使用 app_name 过滤器\n- 保持限制=5-10，最初不要更高\n- 如果查询超时，则以更短的时间范围（30 分钟）重试",
+      "k002": "搜索关键词。具体一点。可选但推荐。",
+      "k003": "按类型过滤。 UI 事件的“输入”（点击、击键）。",
+      "k004": "最大结果 (1-20)。默认值：10",
+      "k005": "ISO 8601 UTC 开始时间。必填。",
+      "k006": "ISO 8601 UTC 结束时间。",
+      "k007": "按应用程序名称过滤。",
+      "k008": "按窗口标题过滤。",
+      "k009": "按说话者姓名过滤音频。",
+      "k010": "今天",
+      "k011": "昨天",
+      "k012": "过去 7 天",
+      "k013": "更早",
+      "k014": "扬声器",
+      "k015": "请求超时。检查Pi是否正常运行。",
+      "k016": "加工...",
+      "k017": "我无法生成响应。",
+      "k018": "登录"
+    },
+    "components_status_permission_buttons": {
+      "k001": "需要重新启动",
+      "k002": "请重新启动应用程序以申请屏幕录制权限",
+      "k003": "错误",
+      "k004": "允许",
+      "k005": "使用权"
+    },
+    "components_store_credit_purchase_dialog": {
+      "k001": "学分不足",
+      "k002": "你需要",
+      "k003": "学分但只有",
+      "k004": "每月",
+      "k005": "无限screenpipe云，优先支持",
+      "k006": "$20/月",
+      "k007": "一度",
+      "k008": "50 学分",
+      "k009": "如果积分未更新，请刷新页面"
+    },
+    "components_update_banner": {
+      "k001": "正在安装更新...",
+      "k002": "screenpipe会自动重启",
+      "k003": "更新失败",
+      "k004": "请重试或手动下载",
+      "k005": "可用",
+      "k006": "screenpipe",
+      "k007": "可用",
+      "k008": "v"
+    },
+    "components_update_notification": {
+      "k001": "Screenpipe 有可用更新"
+    },
+    "components_updater": {
+      "k001": "立即更新！",
+      "k002": "更新中...",
+      "k003": "更新完成",
+      "k004": "重新启动应用程序",
+      "k005": "更新失败",
+      "k006": "更新期间发生错误"
+    },
+    "components_upgrade_dialog": {
+      "k001": "$228/年",
+      "k002": "节省 34%",
+      "k003": "无限查询、所有型号、云端同步、优先支持",
+      "k004": "$29/月",
+      "k005": "登录了解更多信息",
+      "k006": "每天获得 50 次查询 + 访问十四行诗",
+      "k007": "请等待直到",
+      "k008": "您的免费查询将自动重置"
+    }
+  },
+  "chat": {
+    "attachedFrameAlt": "已附加截图",
+    "contextFromSearch": "来自搜索的上下文",
+    "copyMessage": "复制消息",
+    "dropzone": {
+      "subtitle": "支持 PNG、JPG、GIF、WebP",
+      "title": "将图片拖到这里"
+    },
+    "empty": {
+      "example1": "“我在过去一小时做了什么？”",
+      "example2": "“帮我找到 Slack 里的消息”",
+      "subtitle": "搜索你的录屏、转写内容与交互记录",
+      "title": "询问你的屏幕活动"
+    },
+    "goToSettings": "前往设置",
+    "header": {
+      "history": "记录",
+      "historyTitle": "聊天记录",
+      "newChat": "新建",
+      "newChatTitle": "新对话",
+      "subtitle": "屏幕活动助手",
+      "title": "Pipe AI"
+    },
+    "history": {
+      "messagesCount": "{{count}} 条消息",
+      "noHistory": "还没有聊天记录",
+      "noMatches": "没有匹配的对话",
+      "searchPlaceholder": "搜索对话...",
+      "title": "聊天记录"
+    },
+    "input": {
+      "pastedAlt": "已粘贴",
+      "placeholder": "询问你的屏幕内容...（输入 @ 添加过滤器，或粘贴图片）"
+    },
+    "mentions": {
+      "audioOnly": "仅音频/会议",
+      "categories": {
+        "apps": "应用",
+        "contentType": "内容类型",
+        "speakers": "说话人",
+        "time": "时间"
+      },
+      "lastHour": "过去 1 小时",
+      "lastWeek": "过去 7 天",
+      "screenOnly": "仅屏幕文字",
+      "searchingSpeakers": "正在搜索说话人...",
+      "today": "今天的活动",
+      "uiEvents": "UI 事件（点击、按键）",
+      "yesterday": "昨天"
+    },
+    "newChat": "新对话",
+    "pi": {
+      "done": "完成",
+      "failedToStart": "无法启动 Pi",
+      "notRunning": "Pi 未运行",
+      "pleaseWait": "请等待 Pi 启动"
+    },
+    "processing": "处理中...",
+    "toolCall": {
+      "error": "错误",
+      "input": "输入",
+      "output": "输出"
+    },
+    "upgradeNow": "立即升级"
+  },
+  "cliCommand": {
+    "copy": "复制到剪贴板",
+    "description": "你可以使用该命令以当前设置启动 screenpipe。",
+    "title": "CLI 命令",
+    "toastDescription": "CLI 命令已复制到剪贴板。",
+    "toastTitle": "已复制 CLI 命令"
+  },
+  "common": {
+    "appName": "screenpipe",
+    "cancel": "取消",
+    "close": "关闭",
+    "continue": "继续",
+    "dark": "深色",
+    "delete": "删除",
+    "download": "下载",
+    "downloadBetaDescription": "下载 Beta 版本，可与稳定版同时运行",
+    "edit": "编辑",
+    "english": "English",
+    "justNow": "刚刚",
+    "language": "语言",
+    "light": "浅色",
+    "loading": "加载中...",
+    "open": "打开",
+    "openingBetaDownload": "正在打开 Beta 下载页",
+    "save": "保存",
+    "saved": "已保存",
+    "search": "搜索",
+    "simplifiedChinese": "简体中文",
+    "system": "系统",
+    "unavailable": "不可用",
+    "updated": "已更新"
+  },
+  "dialogs": {
+    "breakingChanges": {
+      "deleteAll": "删除所有 pipes",
+      "deleting": "正在删除...",
+      "discord": "Discord",
+      "intro": "我们对 Pipe 系统进行了彻底重构，使其更强大、更高效。这是一次破坏性更新，需要你手动处理。",
+      "purgeErrorDescription": "错误：{{error}}...",
+      "purgeErrorTitle": "删除 pipes 出错",
+      "purgeFailedDescription": "错误：{{error}}...",
+      "purgeFailedTitle": "删除 pipes 失败",
+      "purgedDescription": "现在你可以从商店重新安装更新后的 pipes",
+      "purgedTitle": "已删除所有 pipes",
+      "requiredActions": "需要完成：",
+      "step1": "点击下方按钮删除你现有的所有 pipes",
+      "step2": "从更新后的集合中重新安装你需要的 pipes",
+      "supportPrefix": "遇到问题？欢迎在",
+      "title": "重要更新：全新 Pipe 系统上线",
+      "warning": "点击“删除所有 pipes”会移除你当前所有 pipes。别担心，之后可以在商店重新安装。"
+    },
+    "changelog": {
+      "title": "更新日志"
+    },
+    "login": {
+      "action": "登录",
+      "description": "请先登录以继续。你将被跳转到 screenpi.pe。",
+      "title": "需要登录"
+    }
+  },
+  "emptyScreen": {
+    "subtitle": "点击建议或输入你自己的问题",
+    "suggestions": [
+      "总结过去 15 分钟的音频对话，并提取行动项",
+      "根据过去 15 分钟的工程工作写一份可复现的操作说明",
+      "查看我过去 15 分钟的数据，告诉我如何成为更好的程序员",
+      "生成一张表格，列出我过去 15 分钟做过的所有事情",
+      "用要点列表列出我过去 15 分钟做过的事情（包含时间戳和视频路径）",
+      "给我一段视频，展示我在上午 8:11 在做什么（取 file_path 并以行内代码块输出）"
+    ],
+    "title": "开始使用 Screenpipe"
+  },
+  "featureRequestLink": {
+    "text": "想在这里展示？欢迎联系"
+  },
+  "home": {
+    "permissions": {
+      "audioRecording": "音频录制",
+      "description": "请确保 screenpipe 拥有正常运行所需的权限",
+      "screenRecording": "屏幕录制",
+      "title": "系统权限"
+    },
+    "serverControl": {
+      "description": "启动或重启 screenpipe 服务",
+      "start": "启动服务",
+      "starting": "启动中...",
+      "title": "服务控制"
+    },
+    "serverNotActive": {
+      "description": "screenpipe 服务未在运行。请启动服务或检查权限后继续。",
+      "title": "服务未运行"
+    },
+    "status": {
+      "connecting": "正在连接 screenpipe...",
+      "reconnecting": "正在重连...",
+      "startingUp": "正在启动..."
+    },
+    "toasts": {
+      "restartFailedDescription": "重启 screenpipe 服务失败，请检查日志。",
+      "restartFailedTitle": "重启失败",
+      "restartingServerTitle": "正在重启服务",
+      "serverRestartedDescription": "screenpipe 服务已成功重启。",
+      "serverRestartedTitle": "服务已重启",
+      "startingServerDescription": "正在启动 screenpipe 服务...",
+      "stoppingServerDescription": "正在停止 screenpipe 服务..."
+    }
+  },
+  "inbox": {
+    "clearAll": "全部清除",
+    "dismiss": "忽略",
+    "expand": "展开",
+    "markAllAsRead": "全部标为已读",
+    "noNewMessages": "暂无新消息",
+    "showLess": "收起",
+    "showMore": "显示更多",
+    "title": "收件箱消息"
+  },
+  "notFound": {
+    "description": "无法找到请求的资源",
+    "title": "未找到"
+  },
+  "onboarding": {
+    "login": {
+      "continueWithoutAccount": "不登录继续",
+      "footer": "你的数据始终保存在本机。",
+      "manageAccount": "管理账号",
+      "noAccountSubtitle": "可选登录可解锁：云端 AI、设置同步、优先支持",
+      "noAccountTitle": "无需账号也可使用 screenpipe",
+      "signInOptional": "登录（可选）",
+      "signedInAs": "已登录：{{email}}",
+      "welcomeSubtitle": "100% 本地运行，你的数据不会离开你的设备。",
+      "welcomeTitle": "欢迎使用 screenpipe"
+    },
+    "shortcuts": {
+      "back": "返回",
+      "items": {
+        "showScreenpipeShortcut": {
+          "description": "快速切换 screenpipe 界面",
+          "title": "显示/隐藏 screenpipe"
+        },
+        "startRecordingShortcut": {
+          "description": "开始屏幕录制",
+          "title": "开始录制"
+        },
+        "stopRecordingShortcut": {
+          "description": "结束屏幕录制",
+          "title": "停止录制"
+        }
+      },
+      "recording": "正在录制...",
+      "subtitle": "自定义快捷键，提升效率",
+      "title": "键盘快捷键",
+      "toast": {
+        "disabledDescription": "{{name}} 已禁用",
+        "disabledTitle": "快捷键已禁用",
+        "errorDisableDescription": "无法禁用快捷键。请重试。",
+        "errorDisableTitle": "禁用快捷键失败",
+        "errorUpdateDescription": "无法注册快捷键。请尝试其他组合。",
+        "errorUpdateTitle": "更新快捷键失败",
+        "updatedDescription": "{{name}} 设置为 {{keys}}",
+        "updatedTitle": "快捷键已更新"
+      },
+      "unassigned": "未分配"
+    },
+    "status": {
+      "permissions": {
+        "accessibility": "辅助功能",
+        "continueAnyway": "仍然继续 →",
+        "enable": "启用",
+        "microphone": "麦克风",
+        "screenRecording": "屏幕录制"
+      },
+      "progress": {
+        "audio": "音频",
+        "engine": "引擎",
+        "permissions": "权限",
+        "vision": "视觉"
+      },
+      "stuck": {
+        "help": "求助",
+        "logs": "日志",
+        "sendLogs": "发送日志",
+        "sent": "已发送",
+        "skip": "跳过 →"
+      }
+    },
+    "welcome": {
+      "buttons": {
+        "getStarted": "立即体验",
+        "signInCloud": "登录以启用云端功能"
+      },
+      "features": {
+        "records": "全程本地录制",
+        "search": "AI 搜索",
+        "timeline": "可视化时间线"
+      },
+      "phases": {
+        "ai": {
+          "label": "AI 准备就绪",
+          "sublabel": "随问随答"
+        },
+        "audio": {
+          "label": "录音",
+          "sublabel": "转写"
+        },
+        "recording": {
+          "label": "录屏",
+          "sublabel": "OCR + 上下文"
+        },
+        "timeline": {
+          "label": "构建时间线",
+          "sublabel": "可搜索的历史"
+        }
+      },
+      "searchResult": {
+        "answer": "John 提到 <highlight>Q3 截止日是 8 月 15 日</highlight>",
+        "query": "\"John 对截止日期说了什么？\"",
+        "source": "来自：团队站会 · 昨天 9:34"
+      },
+      "signedIn": "已登录：{{email}}",
+      "subtitle": "为你的屏幕打造 AI 记忆",
+      "timelineLabel": "时间线",
+      "timelineToday": "今天",
+      "trust": "100% 本地 · 开源 · 数据只属于你"
+    }
+  },
+  "permissionRecovery": {
+    "actions": {
+      "fixing": "修复中...",
+      "manual": "手动",
+      "remindMeLater": "稍后提醒我",
+      "resetAndFix": "重置并修复"
+    },
+    "header": {
+      "title": "修复权限"
+    },
+    "paused": {
+      "subtitle": "部分权限被撤销。macOS 更新后可能会发生这种情况。",
+      "title": "录制已暂停"
+    },
+    "rows": {
+      "accessibility": {
+        "description": "键盘快捷键",
+        "label": "辅助功能"
+      },
+      "microphone": {
+        "description": "转写语音",
+        "label": "麦克风"
+      },
+      "screenRecording": {
+        "description": "捕获屏幕内容",
+        "label": "屏幕录制"
+      }
+    },
+    "status": {
+      "ok": "正常"
+    },
+    "success": {
+      "subtitle": "录制将自动恢复",
+      "title": "已全部修复！"
+    },
+    "tip": {
+      "line1": "提示：“重置并修复”会自动移除并重新请求该权限。",
+      "line2": "如果仍无效，请使用“手动”在系统设置中开启。"
+    }
+  },
+  "pipeLogger": {
+    "title": "Pipe 日志"
+  },
+  "rewind": {
+    "relativeTime": {
+      "yesterdayAt": "昨天 {{time}}"
+    },
+    "search": {
+      "fromRecentActivity": "来自你最近的活动",
+      "hints": {
+        "askAI": "⌘⏎ 询问 AI",
+        "close": "esc 关闭",
+        "goToTimeline": "⏎ 跳到时间线",
+        "navigate": "←→↑↓ 导航"
+      },
+      "loadingSuggestions": "正在加载建议...",
+      "noResults": "没有找到 \"{{query}}\" 的结果",
+      "placeholder": "搜索你的记忆...",
+      "typeToSearch": "输入内容以搜索你的屏幕历史"
+    }
+  },
+  "settings": {
+    "connections": {
+      "claude": {
+        "description": "用自然语言搜索你的屏幕录制与音频内容。",
+        "downloading": "下载中...",
+        "install": "安装扩展",
+        "openClaude": "打开 Claude",
+        "successStrong": "Screenpipe 已连接到 Claude！",
+        "successText": "你可以试着问 Claude：“我过去 5 分钟做了什么？”或“搜索我屏幕上今天的会议”。"
+      },
+      "downloadError": {
+        "message": "扩展下载失败，请重试。",
+        "title": "下载错误"
+      },
+      "installed": "已安装",
+      "learnBuild": {
+        "agentsDesc": "自动化工作流",
+        "docsDesc": "完整文档",
+        "mcpDesc": "Cursor、Windsurf",
+        "restApiDesc": "通过 HTTP 查询数据",
+        "sdkDesc": "TS 与 Python",
+        "title": "学习与构建"
+      },
+      "subtitle": "连接 AI 助手与其他应用",
+      "title": "连接"
+    },
+    "general": {
+      "autoStart": {
+        "description": "电脑启动时自动运行",
+        "title": "开机自启"
+      },
+      "autoUpdate": {
+        "description": "自动安装更新",
+        "title": "自动更新"
+      },
+      "beta": {
+        "description": "可与稳定版同时运行",
+        "title": "Beta 版本"
+      },
+      "language": {
+        "description": "界面语言（立即生效）",
+        "title": "语言"
+      },
+      "showOverlayRecording": {
+        "description": "允许 OBS、Screen Studio 等录制悬浮层",
+        "title": "在录屏中显示悬浮层",
+        "toastDescription": "使用快捷键重新打开悬浮层以应用新设置。",
+        "toastOffTitle": "悬浮层将不会出现在录屏中",
+        "toastOnTitle": "悬浮层将出现在录屏中"
+      },
+      "subtitle": "应用偏好与行为",
+      "theme": {
+        "dark": "深色主题",
+        "light": "浅色主题",
+        "system": "跟随系统",
+        "title": "主题"
+      },
+      "timelineMode": {
+        "description": "重新打开时间线以生效",
+        "overlay": "悬浮层",
+        "overlayDesc": "浮动面板",
+        "title": "时间线模式",
+        "toastDescription": "使用快捷键以 {{mode}} 模式打开时间线。",
+        "toastTitle": "已更新时间线模式",
+        "window": "窗口",
+        "windowDesc": "可调整大小的窗口"
+      },
+      "title": "通用"
+    },
+    "loading": "正在加载设置...",
+    "sections": {
+      "account": {
+        "description": "用户账号与认证",
+        "label": "账号"
+      },
+      "ai": {
+        "description": "模型与处理选项",
+        "label": "AI 设置"
+      },
+      "cloudSync": {
+        "description": "在设备间同步你的数据",
+        "label": "云同步"
+      },
+      "connections": {
+        "description": "连接 Claude 等 AI 助手",
+        "label": "连接"
+      },
+      "diskUsage": {
+        "description": "查看 Screenpipe 数据的存储使用情况",
+        "label": "磁盘占用"
+      },
+      "feedback": {
+        "description": "报告问题或提出建议",
+        "label": "反馈"
+      },
+      "general": {
+        "description": "基础偏好与行为设置",
+        "label": "通用"
+      },
+      "recording": {
+        "description": "屏幕与音频录制设置",
+        "label": "录制"
+      },
+      "shortcuts": {
+        "description": "键盘快捷键与热键",
+        "label": "快捷键"
+      }
+    },
+    "title": "设置"
+  },
+  "shortcutReminder": {
+    "hideTitle": "隐藏快捷键提示"
+  },
+  "themeToggle": {
+    "darkMode": "深色模式",
+    "lightMode": "浅色模式",
+    "switchToMode": "切换到{{mode}}模式",
+    "toggle": "切换主题"
+  }
+}
